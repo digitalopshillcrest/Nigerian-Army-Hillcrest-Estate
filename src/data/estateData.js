@@ -1,0 +1,350 @@
+export const ESTATE_NAME = 'Nigerian Army Hillcrest Estate';
+export const ESTATE_SUBTITLE = 'Asokoro II · Abuja';
+
+export const PARTNERS = [
+  {
+    id: 'nigerian-army',
+    num: '01',
+    name: 'Nigerian Army',
+    role: 'Institutional Partner',
+    logo: '/assets/images/nigerian-army-logo.webp',
+    width: 320,
+    height: 320,
+    summary:
+      'Institutional project sponsor anchoring the standards of security, integrity, and lasting community value at Nigerian Army Hillcrest Estate.'
+  },
+  {
+    id: 'senl',
+    num: '02',
+    name: 'Sappers Engineering Nigerian Limited',
+    shortName: 'SENL',
+    role: 'Nigeria Army Engineers',
+    logo: '/assets/images/senl-logo.webp',
+    width: 342,
+    height: 288,
+    summary:
+      'Engineering partner delivering civil infrastructure oversight, site development coordination, and Abuja and Lagos project operations.'
+  },
+  {
+    id: 'city-birds',
+    num: '03',
+    name: 'City Birds Group',
+    role: 'Development Partner',
+    logo: '/assets/images/city-birds-logo.webp',
+    width: 960,
+    height: 472,
+    summary:
+      'Strategic development partner bringing contemporary architectural concepts, master-planned residences, and modern community living to life.'
+  }
+];
+
+export const RESIDENCES = [
+  {
+    id: 'sappers-arena',
+    num: '01',
+    name: 'The Sappers Arena',
+    category: 'Six-Bedroom Detached Villa',
+    filterGroup: 'villas',
+    floorsLabel: '3 Floors',
+    plotSize: '1,000 SQM',
+    bedrooms: '6 Bedrooms',
+    bathrooms: '6.5 Bathrooms',
+    lounges: '1 Primary + 2 Secondary',
+    parking: '4 Car Parks',
+    kitchen: '24.9 sqm + 4.9 sqm Store',
+    extras: 'Study (11.1 sqm), Home Gym (24.5 sqm), Attached BQ',
+    shortDesc:
+      'Flagship three-storey villa with office/study, home gym, 42.5 sqm rooftop balcony, three lounges, and attached boys’ quarters.',
+    inspiration:
+      'Inspired by the Corps of Engineers (The Sappers) who clear the path and build enduring foundations, The Sappers Arena pairs monumental three-storey architecture with expansive entertaining halls and private suites.',
+    image: '/assets/images/sappers-arena.webp',
+    alt: 'The Sappers Arena six-bedroom detached villa exterior',
+    views: [
+      { key: 'exterior', label: 'Exterior', src: '/assets/images/sappers-arena.webp', darkBg: false },
+      { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-sappers-ground.webp', darkBg: true },
+      { key: 'first', label: 'First Floor', src: '/assets/images/fp-sappers-first.webp', darkBg: true },
+      { key: 'second', label: 'Second Floor', src: '/assets/images/fp-sappers-second.webp', darkBg: true }
+    ],
+    floorNotes: [
+      {
+        level: 'Ground Floor Plan',
+        detail: '33.6 sqm living room, 16.2 sqm dining hall, 24.9 sqm kitchen, 19.4 sqm ante room, 24.5 sqm private gym, 19.2 sqm guest bedroom, and 15.3 sqm maid’s quarters.'
+      },
+      {
+        level: 'First Floor Plan',
+        detail: '24.3 sqm family room, 11.1 sqm office/study, two en-suite bedrooms (up to 29.4 sqm), walk-in closets, and a 12.9 sqm balcony.'
+      },
+      {
+        level: 'Second Floor Plan',
+        detail: 'Upper primary suites (29.1 sqm and 29.3 sqm) with walk-in closets (9.8 sqm and 10.1 sqm), 19.2 sqm upper lounge, and 42.5 sqm rooftop terrace.'
+      }
+    ]
+  },
+  {
+    id: 'queen-of-the-battle',
+    num: '02',
+    name: 'The Queen of the Battle',
+    category: 'Five-Bedroom Detached Duplex',
+    filterGroup: 'duplexes',
+    floorsLabel: '2 Floors',
+    plotSize: '700 SQM',
+    bedrooms: '5 Bedrooms',
+    bathrooms: '5.5 Bathrooms',
+    lounges: '37.4 sqm Living + 44.2 sqm Family',
+    parking: '3 Car Parks',
+    kitchen: '21.9 sqm + Laundry & Store',
+    extras: '45.5 sqm Primary Suite, 20.0 sqm Dining',
+    shortDesc:
+      'Commanding five-bedroom detached duplex balancing formal ground reception areas with a 45.5 sqm primary bedroom suite.',
+    inspiration:
+      'Named after the Infantry discipline that anchors the field, this five-bedroom detached duplex combines sharp architectural proportions with active reception halls below and serene private sanctuaries above.',
+    image: '/assets/images/queen-of-the-battle.webp',
+    alt: 'The Queen of the Battle five-bedroom detached duplex exterior',
+    views: [
+      { key: 'exterior', label: 'Exterior', src: '/assets/images/queen-of-the-battle.webp', darkBg: false },
+      { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-queen-ground.webp', darkBg: true },
+      { key: 'first', label: 'First Floor', src: '/assets/images/fp-queen-first.webp', darkBg: true }
+    ],
+    floorNotes: [
+      {
+        level: 'Ground Floor Plan',
+        detail: '6.5 sqm entrance porch, 12.9 sqm ante room, 37.4 sqm living room, 20.0 sqm dining, 21.9 sqm kitchen with store (5.6 sqm) and laundry (4.5 sqm), plus two ground bedrooms.'
+      },
+      {
+        level: 'First Floor Plan',
+        detail: '45.5 sqm master bedroom with 8.9 sqm walk-in closet, 44.2 sqm family room opening to a 23.5 sqm balcony, plus 31.9 sqm and 33.9 sqm en-suite bedrooms.'
+      }
+    ]
+  },
+  {
+    id: 'troopers-villa',
+    num: '03',
+    name: 'The Troopers Villa',
+    category: 'Four-Bedroom Contemporary Duplex',
+    filterGroup: 'duplexes',
+    floorsLabel: '2 Floors',
+    plotSize: '500 SQM',
+    bedrooms: '4 Bedrooms',
+    bathrooms: '4.5 Bathrooms',
+    lounges: '32.9 sqm Living + 18.9 sqm Family',
+    parking: '2 Car Parks',
+    kitchen: '18.1 sqm + 4.6 sqm Store',
+    extras: '13.1 sqm Ante Room, 18.4 sqm Dining',
+    shortDesc:
+      'Dynamic four-bedroom duplex engineered for fluid movement, sunlit glazing, and adaptable family spaces across two levels.',
+    inspiration:
+      'Honoring the agility and discipline of cavalry and frontline formations, The Troopers Villa emphasizes efficient circulation, sunlit living spaces, and flexible work-and-family zones.',
+    image: '/assets/images/troopers-villa.webp',
+    alt: 'The Troopers Villa four-bedroom contemporary duplex exterior',
+    views: [
+      { key: 'exterior', label: 'Exterior', src: '/assets/images/troopers-villa.webp', darkBg: false },
+      { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-troopers-ground.webp', darkBg: true },
+      { key: 'first', label: 'First Floor', src: '/assets/images/fp-troopers-first.webp', darkBg: true }
+    ],
+    floorNotes: [
+      {
+        level: 'Ground Floor Plan',
+        detail: '7.2 sqm entrance porch, 13.1 sqm ante room, 32.9 sqm living lounge, 18.4 sqm dining, 18.1 sqm kitchen with 4.6 sqm store and rear terrace, and a 17.3 sqm guest suite.'
+      },
+      {
+        level: 'First Floor Plan',
+        detail: 'Three upper en-suite bedrooms (28.3 sqm primary, 24.9 sqm, and 24.6 sqm), 18.9 sqm family lounge, 22.3 sqm stair hall, and front balcony.'
+      }
+    ]
+  },
+  {
+    id: 'vulcans-field',
+    num: '04',
+    name: 'The Vulcans Field',
+    category: 'Four-Bedroom Terrace Homes',
+    filterGroup: 'terraces',
+    floorsLabel: '2 Floors',
+    plotSize: '1,000 SQM Block (4 Units)',
+    bedrooms: '4 Bedrooms',
+    bathrooms: '4.5 Bathrooms',
+    lounges: '26.7 sqm Living + 20.7 sqm Family',
+    parking: '2 Car Parks',
+    kitchen: '10.0 sqm + 3.3 sqm Store',
+    extras: '34.1 sqm Primary Suite, 13.1 sqm Balcony',
+    shortDesc:
+      'Sleek industrial-modern four-bedroom terrace residences forged for structural resilience and close-knit neighbourhood camaraderie.',
+    inspiration:
+      'Built around community strength and crisp vertical geometry, The Vulcans Field maximizes residential footprint with dark slate louvers, double-height glass bays, and balanced family quarters.',
+    image: '/assets/images/vulcans-field.webp',
+    alt: 'The Vulcans Field four-bedroom terrace row exterior',
+    views: [
+      { key: 'exterior', label: 'Exterior', src: '/assets/images/vulcans-field.webp', darkBg: false },
+      { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-vulcans-ground.webp', darkBg: true },
+      { key: 'first', label: 'First Floor', src: '/assets/images/fp-vulcans-first.webp', darkBg: true }
+    ],
+    floorNotes: [
+      {
+        level: 'Ground Floor Plan',
+        detail: '4.1 sqm entrance, 9.4 sqm ante room, 26.7 sqm living room, dining zone, 10.0 sqm kitchen with 3.3 sqm store, and 18.8 sqm ground en-suite bedroom.'
+      },
+      {
+        level: 'First Floor Plan',
+        detail: '34.1 sqm master bedroom with walk-in closet, two upper bedrooms (19.4 sqm each), 20.7 sqm family room, and 13.1 sqm covered balcony.'
+      }
+    ]
+  },
+  {
+    id: 'ubiquitous',
+    num: '05',
+    name: 'The Ubiquitous',
+    category: 'Three-Bedroom Semi-Detached',
+    filterGroup: 'terraces',
+    floorsLabel: '2 Floors',
+    plotSize: '350 SQM',
+    bedrooms: '3 Bedrooms',
+    bathrooms: '3.5 Bathrooms',
+    lounges: '14.6 sqm Living + 14.8 sqm Family',
+    parking: '2 Car Parks',
+    kitchen: '8.9 sqm + 10.6 sqm Dining',
+    extras: 'Covered Porch & Upper Balcony',
+    shortDesc:
+      'Smart, efficient three-bedroom semi-detached home combining minimalist architecture with seamless everyday living.',
+    inspiration:
+      'Named for dependable operational support networks that keep life moving smoothly, The Ubiquitous eliminates wasted circulation while offering dual lounges and welcoming timber-clad facades.',
+    image: '/assets/images/ubiquitous.webp',
+    alt: 'The Ubiquitous three-bedroom semi-detached duplex exterior',
+    views: [
+      { key: 'exterior', label: 'Exterior', src: '/assets/images/ubiquitous.webp', darkBg: false },
+      { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-ubiquitous-ground.webp', darkBg: true },
+      { key: 'first', label: 'First Floor', src: '/assets/images/fp-ubiquitous-first.webp', darkBg: true }
+    ],
+    floorNotes: [
+      {
+        level: 'Ground Floor Plan',
+        detail: 'Entry porch and foyer, 14.6 sqm lounge, 10.6 sqm dining area, 8.9 sqm kitchen with rear terrace door, and ground-floor bedroom with bath and closet.'
+      },
+      {
+        level: 'First Floor Plan',
+        detail: 'Two upper bedrooms (13.8 sqm and 12.1 sqm) flanking a central 14.8 sqm family lounge and shaded balcony.'
+      }
+    ]
+  },
+  {
+    id: 'two-bedroom-apartment',
+    num: '06',
+    name: 'Two-Bedroom Apartment',
+    category: 'Apartment Block (6 Units)',
+    filterGroup: 'apartments',
+    floorsLabel: 'Single Level',
+    plotSize: '1,000 SQM Block (6 Units)',
+    bedrooms: '2 Bedrooms',
+    bathrooms: '2.5 Bathrooms',
+    lounges: '24.4 sqm Living & Dining',
+    parking: '1 Car Park',
+    kitchen: '8.3 sqm Fitted Kitchen',
+    extras: 'Dual En-Suite Bedrooms + Visitor WC',
+    shortDesc:
+      'Low-rise multi-unit residences designed for effortless lock-up-and-leave convenience, acoustic privacy, and landscaped parking courts.',
+    inspiration:
+      'Arranged six apartments to a landscaped building footprint, each residence pairs sunlit open-plan living with corner bedroom wings and generous balconies.',
+    image: '/assets/images/two-bedroom-apartment.webp',
+    alt: 'Two-bedroom apartment residential block exterior',
+    views: [
+      { key: 'exterior', label: 'Exterior', src: '/assets/images/two-bedroom-apartment.webp', darkBg: false },
+      { key: 'plan', label: 'Floor Plan', src: '/assets/images/fp-apartment-plan.webp', darkBg: false }
+    ],
+    floorNotes: [
+      {
+        level: 'Apartment Floor Plan',
+        detail: 'Covered entrance porch, 24.4 sqm living and dining zone, 8.3 sqm kitchen, visitor toilet (1.8 sqm), 12.0 sqm master bedroom, and 11.8 sqm second bedroom with full en-suite baths.'
+      }
+    ]
+  }
+];
+
+export const PRICING_DATA = {
+  service: {
+    label: 'Service Personnel',
+    servicedPlots: [
+      { sn: 1, type: '3 Bedroom (Semi-Detached Duplex)', plot: '350 SQM', outright: '₦28,000,000', m3: '₦30,520,000', m6: '₦33,040,000', m12: '₦38,080,000' },
+      { sn: 2, type: '4 Bedroom (Fully Detached Duplex)', plot: '500 SQM', outright: '₦40,000,000', m3: '₦43,600,000', m6: '₦47,200,000', m12: '₦54,400,000' },
+      { sn: 3, type: '5 Bedroom (Fully Detached Duplex)', plot: '700 SQM', outright: '₦56,000,000', m3: '₦61,040,000', m6: '₦66,080,000', m12: '₦71,160,000' },
+      { sn: 4, type: '6 Bedroom Villa', plot: '1,000 SQM', outright: '₦80,000,000', m3: '₦87,200,000', m6: '₦94,400,000', m12: '₦108,800,000' },
+      { sn: 5, type: '4 Units of 4 Bedroom Terrace', plot: '1,000 SQM', outright: '₦120,000,000', m3: '₦130,800,000', m6: '₦141,600,000', m12: '₦163,200,000' },
+      { sn: 6, type: '6 Units of 2 Bedroom Apartment', plot: '1,000 SQM', outright: '₦120,000,000', m3: '₦130,800,000', m6: '₦141,600,000', m12: '₦163,200,000' }
+    ],
+    semiFinished: [
+      { sn: 1, type: '3 Bedroom (Semi-Detached Duplex)', plot: '350 SQM', outright: '₦127,029,000', m3: '₦138,461,610', m6: '₦149,894,220', m12: '₦172,759,440' },
+      { sn: 2, type: '4 Bedroom (Fully Detached Duplex)', plot: '500 SQM', outright: '₦192,265,000', m3: '₦209,568,850', m6: '₦226,872,700', m12: '₦261,480,400' },
+      { sn: 3, type: '5 Bedroom (Fully Detached Duplex)', plot: '700 SQM', outright: '₦273,275,000', m3: '₦297,869,750', m6: '₦322,464,500', m12: '₦371,654,000' },
+      { sn: 4, type: '6 Bedroom Villa', plot: '1,000 SQM', outright: '₦320,000,000', m3: '₦348,800,000', m6: '₦377,600,000', m12: '₦435,200,000' },
+      { sn: 5, type: '4 Bedroom Terrace (Per Unit)', plot: '250 SQM Share', outright: '₦153,885,000', m3: '₦167,734,650', m6: '₦181,584,300', m12: '₦209,283,600' },
+      { sn: 6, type: '2 Bedroom Apartment (Per Unit)', plot: 'Shared Block', outright: '₦74,626,250', m3: '₦81,342,612.50', m6: '₦88,058,975', m12: '₦101,491,700' }
+    ]
+  },
+  public: {
+    label: 'General Public',
+    servicedPlots: [
+      { sn: 1, type: '3 Bedroom (Semi-Detached Duplex)', plot: '350 SQM', outright: '₦33,600,000', m3: '₦36,624,000', m6: '₦39,648,000', m12: '₦45,696,000' },
+      { sn: 2, type: '4 Bedroom (Fully Detached Duplex)', plot: '500 SQM', outright: '₦48,000,000', m3: '₦52,320,000', m6: '₦56,640,000', m12: '₦65,280,000' },
+      { sn: 3, type: '5 Bedroom (Fully Detached Duplex)', plot: '700 SQM', outright: '₦67,200,000', m3: '₦73,248,000', m6: '₦79,296,000', m12: '₦85,392,000' },
+      { sn: 4, type: '6 Bedroom Villa', plot: '1,000 SQM', outright: '₦96,000,000', m3: '₦104,640,000', m6: '₦113,280,000', m12: '₦130,560,000' },
+      { sn: 5, type: '4 Units of 4 Bedroom Terrace', plot: '1,000 SQM', outright: '₦144,000,000', m3: '₦156,960,000', m6: '₦169,920,000', m12: '₦195,840,000' },
+      { sn: 6, type: '6 Units of 2 Bedroom Apartment', plot: '1,000 SQM', outright: '₦144,000,000', m3: '₦156,960,000', m6: '₦169,920,000', m12: '₦195,840,000' }
+    ],
+    semiFinished: [
+      { sn: 1, type: '3 Bedroom (Semi-Detached Duplex)', plot: '350 SQM', outright: '₦152,434,800', m3: '₦166,153,932', m6: '₦179,873,064', m12: '₦207,311,328' },
+      { sn: 2, type: '4 Bedroom (Fully Detached Duplex)', plot: '500 SQM', outright: '₦230,718,000', m3: '₦251,482,620', m6: '₦272,247,240', m12: '₦313,776,480' },
+      { sn: 3, type: '5 Bedroom (Fully Detached Duplex)', plot: '700 SQM', outright: '₦327,930,000', m3: '₦357,443,700', m6: '₦386,957,400', m12: '₦445,984,800' },
+      { sn: 4, type: '6 Bedroom Villa', plot: '1,000 SQM', outright: '₦384,000,000', m3: '₦418,560,000', m6: '₦453,120,000', m12: '₦522,240,000' },
+      { sn: 5, type: '4 Bedroom Terrace (Per Unit)', plot: '250 SQM Share', outright: '₦184,662,000', m3: '₦201,281,580', m6: '₦217,901,160', m12: '₦251,140,320' },
+      { sn: 6, type: '2 Bedroom Apartment (Per Unit)', plot: 'Shared Block', outright: '₦89,551,500', m3: '₦97,611,135', m6: '₦105,670,770', m12: '₦121,790,040' }
+    ]
+  }
+};
+
+export const PHASE1_PLOTS = [
+  { code: 'A', size: '1,000 SQM', description: 'Terrace Building Plots', count: 32 },
+  { code: 'B', size: '1,000 SQM', description: 'Apartment Building Plots', count: 19 },
+  { code: 'C', size: '700 SQM', description: 'Fully Detached Duplex Plots', count: 23 },
+  { code: 'SD', size: '350 SQM', description: 'Semi-Detached Duplex Plots', count: 42 },
+  { code: 'E', size: '500 SQM', description: 'Fully Detached Duplex Plots', count: 30 },
+  { code: 'V', size: '1,000 SQM', description: 'Executive Villa Plots', count: 13 }
+];
+
+export const OFFICES = [
+  {
+    city: 'Abuja Office',
+    entity: 'Sappers Engineering Nigerian Limited (SENL)',
+    address: 'Nigerian Army Properties (NAPL) Complex, Plot 1911 Queen Idia Street, Asokoro, Abuja, Nigeria',
+    landmark: 'Behind A.A. Rano Filling Station.',
+    phones: ['+234 909 2777 711'],
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Plot+1911+Queen+Idia+Street+Asokoro+Abuja+Nigeria'
+  },
+  {
+    city: 'Lagos Office',
+    entity: 'Headquarters, Nigerian Army Engineers',
+    address: 'Bonny Cantonment, Victoria Island, PMB 12731, Lagos, Nigeria',
+    landmark: 'Victoria Island, Lagos.',
+    phones: ['+234 909 2777 778', '+234 909 2777 717'],
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bonny+Cantonment+Victoria+Island+Lagos+Nigeria'
+  }
+];
+
+export const FAQS = [
+  {
+    q: 'What residence types are available at Nigerian Army Hillcrest Estate?',
+    a: 'The collection features six architectural designs: The Sappers Arena (six-bedroom villa), The Queen of the Battle (five-bedroom detached duplex), The Troopers Villa (four-bedroom duplex), The Vulcans Field (four-bedroom terrace), The Ubiquitous (three-bedroom semi-detached), and Two-Bedroom Apartments.'
+  },
+  {
+    q: 'Are both serviced plots and semi-finished homes available?',
+    a: 'Yes. Prospective owners across both Service Personnel and General Public tracks can subscribe to either serviced residential plots or semi-finished homes, with outright, 3-month, 6-month, and 12-month payment schedules.'
+  },
+  {
+    q: 'Where is Nigerian Army Hillcrest Estate located?',
+    a: 'The 100-hectare master-planned development is located in the Asokoro II highlands of Abuja, Nigeria, adjacent to Abuja Central Business District, diplomatic missions, international schools, and healthcare facilities.'
+  },
+  {
+    q: 'Which organizations are developing the estate?',
+    a: 'Nigerian Army Hillcrest Estate is delivered by the Nigerian Army in partnership with Sappers Engineering Nigerian Limited (SENL) and City Birds Group.'
+  },
+  {
+    q: 'How can I book a guided site inspection?',
+    a: 'Call our Abuja office (+234 909 2777 711) or prepare an enquiry on the Contact page via WhatsApp or email to confirm inspection dates.'
+  }
+];
