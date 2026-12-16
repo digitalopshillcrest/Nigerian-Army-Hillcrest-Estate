@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import PageMeta from '../components/PageMeta';
 import { ESTATE_NAME, OFFICES } from '../data/estateData';
 
@@ -15,51 +15,62 @@ const TOPICS = [
   'General estate enquiry'
 ];
 
+const TRACKS = ['Service Personnel', 'General Public', 'Corporate / Institutional'];
+const PLANS = ['Outright Purchase', '3 Months Instalment', '6 Months Instalment', '12 Months Instalment', 'To be discussed'];
+
 export default function ContactPage() {
+  const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const initialTopic = searchParams.get('topic') || '';
-  const [name, setName] = useState('');
-  const [phone, setPhone] = useState('');
+  const initialTrack = searchParams.get('track') || 'General Public';
+  const initialPlan = searchParams.get('plan') || 'Outright Purchase';
+
+  const [name, setName] = useState(searchParams.get('name') || '');
+  const [phone, setPhone] = useState(searchParams.get('phone') || '');
+  const [track, setTrack] = useState(initialTrack);
+  const [plan, setPlan] = useState(initialPlan);
   const [interest, setInterest] = useState(initialTopic);
-  const [message, setMessage] = useState('');
-  const [submitted, setSubmitted] = useState(null);
+  const [message, setMessage] = useState(searchParams.get('message') || '');
   const formRef = useRef(null);
-  const waBtnRef = useRef(null);
 
   useEffect(() => {
-    if (initialTopic) {
-      setInterest(initialTopic);
-    }
-  }, [initialTopic]);
+    if (initialTopic) setInterest(initialTopic);
+    if (searchParams.get('track')) setTrack(searchParams.get('track'));
+    if (searchParams.get('plan')) setPlan(searchParams.get('plan'));
+  }, [initialTopic, searchParams]);
 
   const topicList = interest && !TOPICS.includes(interest) ? [interest, ...TOPICS] : TOPICS;
+  const trackList = track && !TRACKS.includes(track) ? [track, ...TRACKS] : TRACKS;
+  const planList = plan && !PLANS.includes(plan) ? [plan, ...PLANS] : PLANS;
 
   function handleSubmit(e) {
     e.preventDefault();
     if (formRef.current && !formRef.current.reportValidity()) return;
 
-    const payload = [
-      `${ESTATE_NAME} enquiry`,
-      '',
-      `Name: ${name.trim()}`,
-      `Phone: ${phone.trim()}`,
-      `Interest: ${interest}`,
-      `Message: ${message.trim() || 'No additional message'}`
-    ].join('\n');
+    const now = new Date();
+    const ref = `NAHE-${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}-${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`;
+    const date = now.toLocaleDateString('en-GB', { day: '2-digit', month: 'long', year: 'numeric' });
 
-    setSubmitted({
-      whatsappHref: `https://wa.me/2349092777711?text=${encodeURIComponent(payload)}`,
-      mailtoHref: `mailto:info@senl.ng?subject=${encodeURIComponent(`${ESTATE_NAME} Enquiry: ${interest}`)}&body=${encodeURIComponent(payload)}`
-    });
+    const entry = {
+      name: name.trim(),
+      phone: phone.trim(),
+      track,
+      plan,
+      interest,
+      message: message.trim(),
+      ref,
+      date
+    };
 
-    setTimeout(() => waBtnRef.current?.focus(), 40);
+    const query = new URLSearchParams(entry).toString();
+    navigate(`/enquiry-document?${query}`, { state: entry });
   }
 
   return (
     <div className="route-view">
       <PageMeta
         title={`Contact Us | ${ESTATE_NAME}`}
-        description="Contact the Nigerian Army Hillcrest Estate team in Abuja and Lagos for residence specifications, pricing schedules, and site inspections."
+        description="Contact the Nigerian Army Hillcrest Estate team in Abuja and Lagos for residence specifications, pricing schedules, and official enquiry documentation."
       />
 
       <section className="page-intro">
@@ -105,9 +116,9 @@ export default function ContactPage() {
 
           <form className="form" id="enquiry-form" ref={formRef} onSubmit={handleSubmit}>
             <p className="section-kicker">Property enquiry</p>
-            <h2>What would you like to know?</h2>
+            <h2>Generate your enquiry brief.</h2>
             <p className="form-intro">
-              Share your preferred residence typology or allocation track. Review your formatted message and choose WhatsApp or email to send.
+              Complete your selections below to open an official letterhead document that you can save as a .doc file or send via WhatsApp.
             </p>
 
             <div className="field">
@@ -145,6 +156,36 @@ export default function ContactPage() {
             </div>
 
             <div className="field">
+              <label htmlFor="track">Eligibility track</label>
+              <select
+                id="track"
+                name="track"
+                value={track}
+                onChange={(e) => setTrack(e.target.value)}
+                required
+              >
+                {trackList.map((item) => (
+                  <option key={item} value={item}>{item}</option>
+                ))}
+              </select>
+            </div>
+
+            <div className="field">
+              <label htmlFor="plan">Payment preference</label>
+              <select
+                id="plan"
+                name="plan"
+                value={plan}
+                onChange={(e) => setPlan(e.target.value)}
+                required
+              >
+                {planList.map((item) => (
+                  <option key={item} value={item}>{item}</option>
+                ))}
+              </select>
+            </div>
+
+            <div className="field">
               <label htmlFor="interest">Residence or topic</label>
               <select
                 id="interest"
@@ -172,32 +213,11 @@ export default function ContactPage() {
             </div>
 
             <button className="button" type="submit">
-              Prepare enquiry <span aria-hidden="true">↗</span>
+              Continue to enquiry document <span aria-hidden="true">↗</span>
             </button>
 
-            {submitted && (
-              <div className="form-status" id="form-status" role="status" aria-live="polite" tabIndex={-1}>
-                <p>
-                  Your enquiry is ready. Review and send using WhatsApp or your default email client below. Details remain in your browser until you send.
-                </p>
-                <a
-                  ref={waBtnRef}
-                  className="button"
-                  id="whatsapp-link"
-                  href={submitted.whatsappHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Send via WhatsApp <span aria-hidden="true">↗</span>
-                </a>
-                <a className="button button-quiet" href={submitted.mailtoHref}>
-                  Send via Email <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            )}
-
             <p className="caption" style={{ margin: '1rem 0 0' }}>
-              Your details remain local in your browser until you choose a channel. See our <Link to="/privacy">Privacy Policy</Link>.
+              Submitting opens your formatted letterhead brief locally in this browser. See our <Link to="/privacy">Privacy Policy</Link>.
             </p>
           </form>
         </div>

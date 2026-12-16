@@ -8,6 +8,7 @@ import VisionPage from './pages/VisionPage';
 import PartnersPage from './pages/PartnersPage';
 import ProfilePage from './pages/ProfilePage';
 import ContactPage from './pages/ContactPage';
+import EnquiryDocumentPage from './pages/EnquiryDocumentPage';
 import PrivacyPage from './pages/PrivacyPage';
 
 export default function App() {
@@ -35,6 +36,7 @@ export default function App() {
           <Route path="/documentation.html" element={<Navigate to="/estate-profile" replace />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/contact.html" element={<Navigate to="/contact" replace />} />
+          <Route path="/enquiry-document" element={<EnquiryDocumentPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

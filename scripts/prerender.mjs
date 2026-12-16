@@ -50,6 +50,11 @@ const ROUTES = [
     desc: 'Contact the Nigerian Army Hillcrest Estate team in Abuja and Lagos for residence specifications, pricing schedules, and site inspections.'
   },
   {
+    path: '/enquiry-document',
+    title: 'Official Enquiry Document | Nigerian Army Hillcrest Estate',
+    desc: 'Official letterhead property enquiry document for Nigerian Army Hillcrest Estate with Microsoft Word (.doc) export and WhatsApp submission.'
+  },
+  {
     path: '/privacy',
     title: 'Privacy Policy | Nigerian Army Hillcrest Estate',
     desc: 'Privacy policy and enquiry data handling guidelines for Nigerian Army Hillcrest Estate.'

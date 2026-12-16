@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ESTATE_NAME, PARTNERS } from '../data/estateData';
+import { ESTATE_NAME, OFFICES, PARTNERS } from '../data/estateData';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -20,31 +20,38 @@ export default function Footer() {
                 <img
                   key={p.id}
                   src={p.logo}
-                  width={Math.round((34 * p.width) / p.height)}
-                  height="34"
+                  width={Math.round((32 * p.width) / p.height)}
+                  height="32"
                   alt={p.name}
                 />
               ))}
             </div>
           </div>
 
-          <div>
-            <h2>Explore</h2>
-            <ul>
-              <li><Link to="/vision">Vision &amp; setting</Link></li>
-              <li><Link to="/residences">Residence styles &amp; floor plans</Link></li>
-              <li><Link to="/community">Community &amp; masterplan</Link></li>
-              <li><Link to="/partners">Our partners</Link></li>
-            </ul>
-          </div>
+          {OFFICES.map((office) => (
+            <div className="footer-office" key={office.city}>
+              <h2>{office.city}</h2>
+              <address>
+                {office.entity}<br />
+                {office.address}
+              </address>
+              <p>
+                {office.phones.map((num, idx) => (
+                  <span key={num}>
+                    {idx > 0 && ' · '}
+                    <a href={`tel:${num.replace(/\s+/g, '')}`}>{num}</a>
+                  </span>
+                ))}
+              </p>
+            </div>
+          ))}
 
           <div>
-            <h2>Information &amp; Contact</h2>
+            <h2>Quick Links</h2>
             <ul>
-              <li><Link to="/estate-profile">Estate profile &amp; FAQ</Link></li>
-              <li><Link to="/privacy">Privacy policy</Link></li>
+              <li><Link to="/residences">Residences</Link></li>
               <li><Link to="/contact">Make an enquiry</Link></li>
-              <li><a href="tel:+2349092777711">+234 909 2777 711</a></li>
+              <li><Link to="/privacy">Privacy policy</Link></li>
             </ul>
           </div>
         </div>

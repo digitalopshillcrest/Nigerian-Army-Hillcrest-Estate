@@ -82,7 +82,7 @@ export default function PricingSchedule() {
                   <td>{row.m12}</td>
                   <td>
                     <Link
-                      to={`/contact?topic=${encodeURIComponent(`${track.label} | ${productType === 'servicedPlots' ? 'Serviced Plot' : 'Semi-Finished House'} | ${row.type}`)}`}
+                      to={`/contact?topic=${encodeURIComponent(`${productType === 'servicedPlots' ? 'Serviced Plot' : 'Semi-Finished House'} | ${row.type}`)}&track=${encodeURIComponent(track.label)}`}
                       className="link-arrow"
                       style={{ marginTop: 0 }}
                     >
