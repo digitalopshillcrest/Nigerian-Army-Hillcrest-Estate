@@ -8,14 +8,14 @@ Nigerian Army Hillcrest Estate is a 100-hectare master-planned residential commu
 - Sappers Engineering Nigerian Limited, SENL (Engineering Partner)
 - City Birds Group (Development Partner)
 
-## Residence Collection
+## Signature Residences Collection
 
-1. **The Sappers Arena** (Six-Bedroom Detached Villa, three levels, office/study, home gym, attached boys' quarters, rooftop terrace, and four-car parking)
-2. **The Queen of the Battle** (Five-Bedroom Detached Duplex, two levels, 45.5 sqm primary suite, laundry and store, and three-car parking)
-3. **The Troopers Villa** (Four-Bedroom Contemporary Duplex, two levels, primary and upper family lounges, ante room, and two-car parking)
-4. **The Vulcans Field** (Four-Bedroom Terrace Homes, two levels, modern glazed elevation, upper family room, and two-car parking)
-5. **The Ubiquitous** (Three-Bedroom Semi-Detached Homes, two levels, ground and upper lounges, balcony, and two-car parking)
-6. **Two-Bedroom Apartment** (Efficient single-level residences arranged in six-unit landscaped blocks with dedicated resident parking)
+1. **Diamond Villa** (6-Bedroom Fully Detached Villa, 1,000 sqm plot, three levels, office/study, home gym, attached boys' quarters, and four-car parking)
+2. **Sapphire Duplex** (5-Bedroom Fully Detached Duplex, 700 sqm plot, two levels, 45.5 sqm primary suite, laundry and store, and three-car parking)
+3. **Emerald Residence** (4-Bedroom Fully Detached Duplex, 500 sqm plot, two levels, primary and upper family lounges, ante room, and two-car parking)
+4. **Ruby Residence** (3-Bedroom Semi-Detached Duplex with Boys' Quarters, 350 sqm plot, two levels, dual lounges, and two-car parking)
+5. **Onyx Terrace** (4-Bedroom Terrace Homes, 4 units on 1,000 sqm development, two levels, shaded balconies, and two-car parking)
+6. **Opal Apartments** (2-Bedroom Apartments, 6 exclusive units on 1,000 sqm development, single-level layout, dual en-suite bedrooms, and resident parking)
 
 ## Project Offices
 

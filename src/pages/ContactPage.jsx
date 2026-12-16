@@ -4,12 +4,12 @@ import PageMeta from '../components/PageMeta';
 import { ESTATE_NAME, OFFICES } from '../data/estateData';
 
 const TOPICS = [
-  'The Sappers Arena (Six-Bedroom Villa)',
-  'The Queen of the Battle (Five-Bedroom Duplex)',
-  'The Troopers Villa (Four-Bedroom Duplex)',
-  'The Vulcans Field (Four-Bedroom Terrace)',
-  'The Ubiquitous (Three-Bedroom Semi-Detached)',
-  'Two-Bedroom Apartment',
+  'Diamond Villa (6-Bedroom Fully Detached Villa · 1,000 SQM)',
+  'Sapphire Duplex (5-Bedroom Fully Detached Duplex · 700 SQM)',
+  'Emerald Residence (4-Bedroom Fully Detached Duplex · 500 SQM)',
+  "Ruby Residence (3-Bedroom Semi-Detached Duplex with BQ · 350 SQM)",
+  'Onyx Terrace (4-Bedroom Terrace Homes · 1,000 SQM)',
+  'Opal Apartments (2-Bedroom Apartments · 1,000 SQM)',
   'Serviced plots & allocation pricing',
   'Site inspection request',
   'General estate enquiry'

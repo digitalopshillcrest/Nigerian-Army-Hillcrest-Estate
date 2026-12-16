@@ -40,10 +40,10 @@ export const PARTNERS = [
 
 export const RESIDENCES = [
   {
-    id: 'sappers-arena',
+    id: 'diamond-villa',
     num: '01',
-    name: 'The Sappers Arena',
-    category: 'Six-Bedroom Detached Villa',
+    name: 'Diamond Villa',
+    category: '6-Bedroom Fully Detached Villa',
     filterGroup: 'villas',
     floorsLabel: '3 Floors',
     plotSize: '1,000 SQM',
@@ -51,14 +51,14 @@ export const RESIDENCES = [
     bathrooms: '6.5 Bathrooms',
     lounges: '1 Primary + 2 Secondary',
     parking: '4 Car Parks',
-    kitchen: '24.9 sqm + 4.9 sqm Store',
-    extras: 'Study (11.1 sqm), Home Gym (24.5 sqm), Attached BQ',
+    kitchen: '1 Large Kitchen (24.9 sqm)',
+    extras: "Study (11.1 sqm), Gym (24.5 sqm), Attached Boys' Quarters",
     shortDesc:
-      'Flagship three-storey villa with office/study, home gym, 42.5 sqm rooftop balcony, three lounges, and attached boys’ quarters.',
+      "Positioned on a 1,000 sqm plot with expansive indoor and outdoor spaces, study, home gym, three lounges, and attached boys' quarters.",
     inspiration:
-      'Inspired by the Corps of Engineers (The Sappers) who clear the path and build enduring foundations, The Sappers Arena pairs monumental three-storey architecture with expansive entertaining halls and private suites.',
+      'The ultimate expression of luxury, Diamond Villa is majestically positioned on a 1,000 square metre plot. Designed for grand living and gracious entertaining, it features expansive indoor and outdoor spaces, exceptional privacy, and an architectural presence that reflects prestige and uncompromising elegance.',
     image: '/assets/images/sappers-arena.webp',
-    alt: 'The Sappers Arena six-bedroom detached villa exterior',
+    alt: 'Diamond Villa six-bedroom fully detached villa exterior',
     views: [
       { key: 'exterior', label: 'Exterior', src: '/assets/images/sappers-arena.webp', darkBg: false },
       { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-sappers-ground.webp', darkBg: true },
@@ -68,7 +68,7 @@ export const RESIDENCES = [
     floorNotes: [
       {
         level: 'Ground Floor Plan',
-        detail: '33.6 sqm living room, 16.2 sqm dining hall, 24.9 sqm kitchen, 19.4 sqm ante room, 24.5 sqm private gym, 19.2 sqm guest bedroom, and 15.3 sqm maid’s quarters.'
+        detail: "33.6 sqm living room, 16.2 sqm dining hall, 24.9 sqm kitchen, 19.4 sqm ante room, 24.5 sqm gym, 19.2 sqm guest bedroom, and 15.3 sqm maid's quarters."
       },
       {
         level: 'First Floor Plan',
@@ -81,10 +81,10 @@ export const RESIDENCES = [
     ]
   },
   {
-    id: 'queen-of-the-battle',
+    id: 'sapphire-duplex',
     num: '02',
-    name: 'The Queen of the Battle',
-    category: 'Five-Bedroom Detached Duplex',
+    name: 'Sapphire Duplex',
+    category: '5-Bedroom Fully Detached Duplex',
     filterGroup: 'duplexes',
     floorsLabel: '2 Floors',
     plotSize: '700 SQM',
@@ -92,14 +92,14 @@ export const RESIDENCES = [
     bathrooms: '5.5 Bathrooms',
     lounges: '37.4 sqm Living + 44.2 sqm Family',
     parking: '3 Car Parks',
-    kitchen: '21.9 sqm + Laundry & Store',
-    extras: '45.5 sqm Primary Suite, 20.0 sqm Dining',
+    kitchen: '1 Large Kitchen (21.9 sqm)',
+    extras: '45.5 sqm Primary Suite, Laundry & Store',
     shortDesc:
-      'Commanding five-bedroom detached duplex balancing formal ground reception areas with a 45.5 sqm primary bedroom suite.',
+      'Occupying a generous 700 sqm plot, designed for spacious family living with seamless functionality and a 45.5 sqm primary suite.',
     inspiration:
-      'Named after the Infantry discipline that anchors the field, this five-bedroom detached duplex combines sharp architectural proportions with active reception halls below and serene private sanctuaries above.',
+      'Occupying a generous 700 square metre plot, Sapphire Duplex is masterfully designed to provide spacious family living with seamless functionality. Every room is carefully proportioned to create an atmosphere of openness, refinement, and effortless sophistication.',
     image: '/assets/images/queen-of-the-battle.webp',
-    alt: 'The Queen of the Battle five-bedroom detached duplex exterior',
+    alt: 'Sapphire Duplex five-bedroom fully detached duplex exterior',
     views: [
       { key: 'exterior', label: 'Exterior', src: '/assets/images/queen-of-the-battle.webp', darkBg: false },
       { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-queen-ground.webp', darkBg: true },
@@ -112,15 +112,15 @@ export const RESIDENCES = [
       },
       {
         level: 'First Floor Plan',
-        detail: '45.5 sqm master bedroom with 8.9 sqm walk-in closet, 44.2 sqm family room opening to a 23.5 sqm balcony, plus 31.9 sqm and 33.9 sqm en-suite bedrooms.'
+        detail: '45.5 sqm primary suite with 8.9 sqm walk-in closet, 44.2 sqm family room opening onto a 23.5 sqm balcony, plus 31.9 sqm and 33.9 sqm en-suite bedrooms.'
       }
     ]
   },
   {
-    id: 'troopers-villa',
+    id: 'emerald-residence',
     num: '03',
-    name: 'The Troopers Villa',
-    category: 'Four-Bedroom Contemporary Duplex',
+    name: 'Emerald Residence',
+    category: '4-Bedroom Fully Detached Duplex',
     filterGroup: 'duplexes',
     floorsLabel: '2 Floors',
     plotSize: '500 SQM',
@@ -128,14 +128,14 @@ export const RESIDENCES = [
     bathrooms: '4.5 Bathrooms',
     lounges: '32.9 sqm Living + 18.9 sqm Family',
     parking: '2 Car Parks',
-    kitchen: '18.1 sqm + 4.6 sqm Store',
+    kitchen: '18.1 sqm Kitchen + 4.6 sqm Store',
     extras: '13.1 sqm Ante Room, 18.4 sqm Dining',
     shortDesc:
-      'Dynamic four-bedroom duplex engineered for fluid movement, sunlit glazing, and adaptable family spaces across two levels.',
+      'Set on 500 sqm, offering contemporary architecture and practical luxury shaped around natural light and ventilation.',
     inspiration:
-      'Honoring the agility and discipline of cavalry and frontline formations, The Troopers Villa emphasizes efficient circulation, sunlit living spaces, and flexible work-and-family zones.',
+      'Set on 500 square metres, Emerald Residence offers the perfect harmony of contemporary architecture and practical luxury. Its carefully planned layout maximises natural light, ventilation, and living space, creating a home that is both elegant and welcoming.',
     image: '/assets/images/troopers-villa.webp',
-    alt: 'The Troopers Villa four-bedroom contemporary duplex exterior',
+    alt: 'Emerald Residence four-bedroom fully detached duplex exterior',
     views: [
       { key: 'exterior', label: 'Exterior', src: '/assets/images/troopers-villa.webp', darkBg: false },
       { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-troopers-ground.webp', darkBg: true },
@@ -144,34 +144,34 @@ export const RESIDENCES = [
     floorNotes: [
       {
         level: 'Ground Floor Plan',
-        detail: '7.2 sqm entrance porch, 13.1 sqm ante room, 32.9 sqm living lounge, 18.4 sqm dining, 18.1 sqm kitchen with 4.6 sqm store and rear terrace, and a 17.3 sqm guest suite.'
+        detail: '7.2 sqm entrance porch, 13.1 sqm ante room, 32.9 sqm family lounge, 18.4 sqm dining, 18.1 sqm kitchen with 4.6 sqm store and rear terrace, and a 17.3 sqm guest suite.'
       },
       {
         level: 'First Floor Plan',
-        detail: 'Three upper en-suite bedrooms (28.3 sqm primary, 24.9 sqm, and 24.6 sqm), 18.9 sqm family lounge, 22.3 sqm stair hall, and front balcony.'
+        detail: 'Three upper en-suite bedrooms (28.3 sqm primary, 24.9 sqm, and 24.6 sqm), 18.9 sqm upper lounge, 22.3 sqm stair hall, and front balcony.'
       }
     ]
   },
   {
-    id: 'vulcans-field',
+    id: 'ruby-residence',
     num: '04',
-    name: 'The Vulcans Field',
-    category: 'Four-Bedroom Terrace Homes',
+    name: 'Ruby Residence',
+    category: "3-Bedroom Semi-Detached Duplex with Boys' Quarters",
     filterGroup: 'terraces',
     floorsLabel: '2 Floors',
-    plotSize: '1,000 SQM Block (4 Units)',
-    bedrooms: '4 Bedrooms',
+    plotSize: '350 SQM',
+    bedrooms: '3 Bedrooms + BQ',
     bathrooms: '4.5 Bathrooms',
     lounges: '26.7 sqm Living + 20.7 sqm Family',
     parking: '2 Car Parks',
-    kitchen: '10.0 sqm + 3.3 sqm Store',
+    kitchen: '1 Large Kitchen (10.0 sqm)',
     extras: '34.1 sqm Primary Suite, 13.1 sqm Balcony',
     shortDesc:
-      'Sleek industrial-modern four-bedroom terrace residences forged for structural resilience and close-knit neighbourhood camaraderie.',
+      "Thoughtfully crafted on a 350 sqm plot complete with Boys' Quarters, blending well-defined living spaces with timeless elegance.",
     inspiration:
-      'Built around community strength and crisp vertical geometry, The Vulcans Field maximizes residential footprint with dark slate louvers, double-height glass bays, and balanced family quarters.',
+      "Thoughtfully crafted on a 350 square metre plot, Ruby Residence demonstrates that intelligent design can deliver both comfort and distinction. Complete with a Boys' Quarters, it offers well-defined living spaces that combine functionality with timeless elegance.",
     image: '/assets/images/vulcans-field.webp',
-    alt: 'The Vulcans Field four-bedroom terrace row exterior',
+    alt: 'Ruby Residence three-bedroom semi-detached duplex exterior',
     views: [
       { key: 'exterior', label: 'Exterior', src: '/assets/images/vulcans-field.webp', darkBg: false },
       { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-vulcans-ground.webp', darkBg: true },
@@ -180,7 +180,7 @@ export const RESIDENCES = [
     floorNotes: [
       {
         level: 'Ground Floor Plan',
-        detail: '4.1 sqm entrance, 9.4 sqm ante room, 26.7 sqm living room, dining zone, 10.0 sqm kitchen with 3.3 sqm store, and 18.8 sqm ground en-suite bedroom.'
+        detail: '4.1 sqm entrance, 9.4 sqm ante room, 26.7 sqm living room, dining zone, 10.0 sqm kitchen with 3.3 sqm store, and 18.8 sqm ground suite.'
       },
       {
         level: 'First Floor Plan',
@@ -189,25 +189,25 @@ export const RESIDENCES = [
     ]
   },
   {
-    id: 'ubiquitous',
+    id: 'onyx-terrace',
     num: '05',
-    name: 'The Ubiquitous',
-    category: 'Three-Bedroom Semi-Detached',
+    name: 'Onyx Terrace',
+    category: '4-Bedroom Terrace Homes (4 Units)',
     filterGroup: 'terraces',
     floorsLabel: '2 Floors',
-    plotSize: '350 SQM',
-    bedrooms: '3 Bedrooms',
+    plotSize: '1,000 SQM Development',
+    bedrooms: '4 Bedrooms',
     bathrooms: '3.5 Bathrooms',
-    lounges: '14.6 sqm Living + 14.8 sqm Family',
+    lounges: '1 Primary + 1 Secondary',
     parking: '2 Car Parks',
-    kitchen: '8.9 sqm + 10.6 sqm Dining',
-    extras: 'Covered Porch & Upper Balcony',
+    kitchen: '1 Fitted Kitchen',
+    extras: 'Covered Porch & Shaded Upper Balcony',
     shortDesc:
-      'Smart, efficient three-bedroom semi-detached home combining minimalist architecture with seamless everyday living.',
+      'Contemporary 4-bedroom terrace development planned to maximise natural light, privacy, and refined community living.',
     inspiration:
-      'Named for dependable operational support networks that keep life moving smoothly, The Ubiquitous eliminates wasted circulation while offering dual lounges and welcoming timber-clad facades.',
+      'The Onyx Terrace development is carefully planned to provide spacious contemporary homes within an exclusive setting. Every residence is designed to maximise space, natural light, privacy, and comfort while fostering a refined sense of community.',
     image: '/assets/images/ubiquitous.webp',
-    alt: 'The Ubiquitous three-bedroom semi-detached duplex exterior',
+    alt: 'Onyx Terrace four-bedroom terrace homes exterior',
     views: [
       { key: 'exterior', label: 'Exterior', src: '/assets/images/ubiquitous.webp', darkBg: false },
       { key: 'ground', label: 'Ground Floor', src: '/assets/images/fp-ubiquitous-ground.webp', darkBg: true },
@@ -220,30 +220,30 @@ export const RESIDENCES = [
       },
       {
         level: 'First Floor Plan',
-        detail: 'Two upper bedrooms (13.8 sqm and 12.1 sqm) flanking a central 14.8 sqm family lounge and shaded balcony.'
+        detail: 'Two upper bedrooms (13.8 sqm and 12.1 sqm) flanking a central 14.8 sqm family lounge and shaded upper balcony.'
       }
     ]
   },
   {
-    id: 'two-bedroom-apartment',
+    id: 'opal-apartments',
     num: '06',
-    name: 'Two-Bedroom Apartment',
-    category: 'Apartment Block (6 Units)',
+    name: 'Opal Apartments',
+    category: '2-Bedroom Apartments (6 Units)',
     filterGroup: 'apartments',
     floorsLabel: 'Single Level',
-    plotSize: '1,000 SQM Block (6 Units)',
+    plotSize: '1,000 SQM Development',
     bedrooms: '2 Bedrooms',
     bathrooms: '2.5 Bathrooms',
-    lounges: '24.4 sqm Living & Dining',
+    lounges: '1 Primary Lounge (24.4 sqm)',
     parking: '1 Car Park',
-    kitchen: '8.3 sqm Fitted Kitchen',
-    extras: 'Dual En-Suite Bedrooms + Visitor WC',
+    kitchen: '1 Fitted Kitchen (8.3 sqm)',
+    extras: '6 Exclusive Units in Landscaped Block',
     shortDesc:
-      'Low-rise multi-unit residences designed for effortless lock-up-and-leave convenience, acoustic privacy, and landscaped parking courts.',
+      'Six exclusive 2-bedroom apartments thoughtfully designed for stylish, efficient, and comfortable living in a secure setting.',
     inspiration:
-      'Arranged six apartments to a landscaped building footprint, each residence pairs sunlit open-plan living with corner bedroom wings and generous balconies.',
+      'Comprising six exclusive 2-bedroom apartments across a 1,000 square metre development, Opal Apartments are thoughtfully designed to deliver stylish, efficient, and comfortable living within a beautifully landscaped residential setting.',
     image: '/assets/images/two-bedroom-apartment.webp',
-    alt: 'Two-bedroom apartment residential block exterior',
+    alt: 'Opal Apartments two-bedroom residential block exterior',
     views: [
       { key: 'exterior', label: 'Exterior', src: '/assets/images/two-bedroom-apartment.webp', darkBg: false },
       { key: 'plan', label: 'Floor Plan', src: '/assets/images/fp-apartment-plan.webp', darkBg: false }
@@ -251,7 +251,7 @@ export const RESIDENCES = [
     floorNotes: [
       {
         level: 'Apartment Floor Plan',
-        detail: 'Covered entrance porch, 24.4 sqm living and dining zone, 8.3 sqm kitchen, visitor toilet (1.8 sqm), 12.0 sqm master bedroom, and 11.8 sqm second bedroom with full en-suite baths.'
+        detail: 'Covered entrance porch, 24.4 sqm living and dining corridor, 8.3 sqm kitchen, visitor toilet (1.8 sqm), 12.0 sqm master bedroom, and 11.8 sqm second bedroom with full en-suite baths.'
       }
     ]
   }
@@ -261,50 +261,50 @@ export const PRICING_DATA = {
   service: {
     label: 'Service Personnel',
     servicedPlots: [
-      { sn: 1, type: '3 Bedroom (Semi-Detached Duplex)', plot: '350 SQM', outright: '₦28,000,000', m3: '₦30,520,000', m6: '₦33,040,000', m12: '₦38,080,000' },
-      { sn: 2, type: '4 Bedroom (Fully Detached Duplex)', plot: '500 SQM', outright: '₦40,000,000', m3: '₦43,600,000', m6: '₦47,200,000', m12: '₦54,400,000' },
-      { sn: 3, type: '5 Bedroom (Fully Detached Duplex)', plot: '700 SQM', outright: '₦56,000,000', m3: '₦61,040,000', m6: '₦66,080,000', m12: '₦71,160,000' },
-      { sn: 4, type: '6 Bedroom Villa', plot: '1,000 SQM', outright: '₦80,000,000', m3: '₦87,200,000', m6: '₦94,400,000', m12: '₦108,800,000' },
-      { sn: 5, type: '4 Units of 4 Bedroom Terrace', plot: '1,000 SQM', outright: '₦120,000,000', m3: '₦130,800,000', m6: '₦141,600,000', m12: '₦163,200,000' },
-      { sn: 6, type: '6 Units of 2 Bedroom Apartment', plot: '1,000 SQM', outright: '₦120,000,000', m3: '₦130,800,000', m6: '₦141,600,000', m12: '₦163,200,000' }
+      { sn: 1, type: 'Ruby Residence (3 Bedroom Semi-Detached)', plot: '350 SQM', outright: '₦28,000,000', m3: '₦30,520,000', m6: '₦33,040,000', m12: '₦38,080,000' },
+      { sn: 2, type: 'Emerald Residence (4 Bedroom Detached)', plot: '500 SQM', outright: '₦40,000,000', m3: '₦43,600,000', m6: '₦47,200,000', m12: '₦54,400,000' },
+      { sn: 3, type: 'Sapphire Duplex (5 Bedroom Detached)', plot: '700 SQM', outright: '₦56,000,000', m3: '₦61,040,000', m6: '₦66,080,000', m12: '₦71,160,000' },
+      { sn: 4, type: 'Diamond Villa (6 Bedroom Villa)', plot: '1,000 SQM', outright: '₦80,000,000', m3: '₦87,200,000', m6: '₦94,400,000', m12: '₦108,800,000' },
+      { sn: 5, type: 'Onyx Terrace (4 Units of 4 Bedroom Terrace)', plot: '1,000 SQM', outright: '₦120,000,000', m3: '₦130,800,000', m6: '₦141,600,000', m12: '₦163,200,000' },
+      { sn: 6, type: 'Opal Apartments (6 Units of 2 Bedroom Apartment)', plot: '1,000 SQM', outright: '₦120,000,000', m3: '₦130,800,000', m6: '₦141,600,000', m12: '₦163,200,000' }
     ],
     semiFinished: [
-      { sn: 1, type: '3 Bedroom (Semi-Detached Duplex)', plot: '350 SQM', outright: '₦127,029,000', m3: '₦138,461,610', m6: '₦149,894,220', m12: '₦172,759,440' },
-      { sn: 2, type: '4 Bedroom (Fully Detached Duplex)', plot: '500 SQM', outright: '₦192,265,000', m3: '₦209,568,850', m6: '₦226,872,700', m12: '₦261,480,400' },
-      { sn: 3, type: '5 Bedroom (Fully Detached Duplex)', plot: '700 SQM', outright: '₦273,275,000', m3: '₦297,869,750', m6: '₦322,464,500', m12: '₦371,654,000' },
-      { sn: 4, type: '6 Bedroom Villa', plot: '1,000 SQM', outright: '₦320,000,000', m3: '₦348,800,000', m6: '₦377,600,000', m12: '₦435,200,000' },
-      { sn: 5, type: '4 Bedroom Terrace (Per Unit)', plot: '250 SQM Share', outright: '₦153,885,000', m3: '₦167,734,650', m6: '₦181,584,300', m12: '₦209,283,600' },
-      { sn: 6, type: '2 Bedroom Apartment (Per Unit)', plot: 'Shared Block', outright: '₦74,626,250', m3: '₦81,342,612.50', m6: '₦88,058,975', m12: '₦101,491,700' }
+      { sn: 1, type: 'Ruby Residence (3 Bedroom Semi-Detached)', plot: '350 SQM', outright: '₦127,029,000', m3: '₦138,461,610', m6: '₦149,894,220', m12: '₦172,759,440' },
+      { sn: 2, type: 'Emerald Residence (4 Bedroom Detached)', plot: '500 SQM', outright: '₦192,265,000', m3: '₦209,568,850', m6: '₦226,872,700', m12: '₦261,480,400' },
+      { sn: 3, type: 'Sapphire Duplex (5 Bedroom Detached)', plot: '700 SQM', outright: '₦273,275,000', m3: '₦297,869,750', m6: '₦322,464,500', m12: '₦371,654,000' },
+      { sn: 4, type: 'Diamond Villa (6 Bedroom Villa)', plot: '1,000 SQM', outright: '₦320,000,000', m3: '₦348,800,000', m6: '₦377,600,000', m12: '₦435,200,000' },
+      { sn: 5, type: 'Onyx Terrace (Per 4 Bedroom Unit)', plot: '1,000 SQM Dev.', outright: '₦153,885,000', m3: '₦167,734,650', m6: '₦181,584,300', m12: '₦209,283,600' },
+      { sn: 6, type: 'Opal Apartments (Per 2 Bedroom Unit)', plot: '1,000 SQM Dev.', outright: '₦74,626,250', m3: '₦81,342,612.50', m6: '₦88,058,975', m12: '₦101,491,700' }
     ]
   },
   public: {
     label: 'General Public',
     servicedPlots: [
-      { sn: 1, type: '3 Bedroom (Semi-Detached Duplex)', plot: '350 SQM', outright: '₦33,600,000', m3: '₦36,624,000', m6: '₦39,648,000', m12: '₦45,696,000' },
-      { sn: 2, type: '4 Bedroom (Fully Detached Duplex)', plot: '500 SQM', outright: '₦48,000,000', m3: '₦52,320,000', m6: '₦56,640,000', m12: '₦65,280,000' },
-      { sn: 3, type: '5 Bedroom (Fully Detached Duplex)', plot: '700 SQM', outright: '₦67,200,000', m3: '₦73,248,000', m6: '₦79,296,000', m12: '₦85,392,000' },
-      { sn: 4, type: '6 Bedroom Villa', plot: '1,000 SQM', outright: '₦96,000,000', m3: '₦104,640,000', m6: '₦113,280,000', m12: '₦130,560,000' },
-      { sn: 5, type: '4 Units of 4 Bedroom Terrace', plot: '1,000 SQM', outright: '₦144,000,000', m3: '₦156,960,000', m6: '₦169,920,000', m12: '₦195,840,000' },
-      { sn: 6, type: '6 Units of 2 Bedroom Apartment', plot: '1,000 SQM', outright: '₦144,000,000', m3: '₦156,960,000', m6: '₦169,920,000', m12: '₦195,840,000' }
+      { sn: 1, type: 'Ruby Residence (3 Bedroom Semi-Detached)', plot: '350 SQM', outright: '₦33,600,000', m3: '₦36,624,000', m6: '₦39,648,000', m12: '₦45,696,000' },
+      { sn: 2, type: 'Emerald Residence (4 Bedroom Detached)', plot: '500 SQM', outright: '₦48,000,000', m3: '₦52,320,000', m6: '₦56,640,000', m12: '₦65,280,000' },
+      { sn: 3, type: 'Sapphire Duplex (5 Bedroom Detached)', plot: '700 SQM', outright: '₦67,200,000', m3: '₦73,248,000', m6: '₦79,296,000', m12: '₦85,392,000' },
+      { sn: 4, type: 'Diamond Villa (6 Bedroom Villa)', plot: '1,000 SQM', outright: '₦96,000,000', m3: '₦104,640,000', m6: '₦113,280,000', m12: '₦130,560,000' },
+      { sn: 5, type: 'Onyx Terrace (4 Units of 4 Bedroom Terrace)', plot: '1,000 SQM', outright: '₦144,000,000', m3: '₦156,960,000', m6: '₦169,920,000', m12: '₦195,840,000' },
+      { sn: 6, type: 'Opal Apartments (6 Units of 2 Bedroom Apartment)', plot: '1,000 SQM', outright: '₦144,000,000', m3: '₦156,960,000', m6: '₦169,920,000', m12: '₦195,840,000' }
     ],
     semiFinished: [
-      { sn: 1, type: '3 Bedroom (Semi-Detached Duplex)', plot: '350 SQM', outright: '₦152,434,800', m3: '₦166,153,932', m6: '₦179,873,064', m12: '₦207,311,328' },
-      { sn: 2, type: '4 Bedroom (Fully Detached Duplex)', plot: '500 SQM', outright: '₦230,718,000', m3: '₦251,482,620', m6: '₦272,247,240', m12: '₦313,776,480' },
-      { sn: 3, type: '5 Bedroom (Fully Detached Duplex)', plot: '700 SQM', outright: '₦327,930,000', m3: '₦357,443,700', m6: '₦386,957,400', m12: '₦445,984,800' },
-      { sn: 4, type: '6 Bedroom Villa', plot: '1,000 SQM', outright: '₦384,000,000', m3: '₦418,560,000', m6: '₦453,120,000', m12: '₦522,240,000' },
-      { sn: 5, type: '4 Bedroom Terrace (Per Unit)', plot: '250 SQM Share', outright: '₦184,662,000', m3: '₦201,281,580', m6: '₦217,901,160', m12: '₦251,140,320' },
-      { sn: 6, type: '2 Bedroom Apartment (Per Unit)', plot: 'Shared Block', outright: '₦89,551,500', m3: '₦97,611,135', m6: '₦105,670,770', m12: '₦121,790,040' }
+      { sn: 1, type: 'Ruby Residence (3 Bedroom Semi-Detached)', plot: '350 SQM', outright: '₦152,434,800', m3: '₦166,153,932', m6: '₦179,873,064', m12: '₦207,311,328' },
+      { sn: 2, type: 'Emerald Residence (4 Bedroom Detached)', plot: '500 SQM', outright: '₦230,718,000', m3: '₦251,482,620', m6: '₦272,247,240', m12: '₦313,776,480' },
+      { sn: 3, type: 'Sapphire Duplex (5 Bedroom Detached)', plot: '700 SQM', outright: '₦327,930,000', m3: '₦357,443,700', m6: '₦386,957,400', m12: '₦445,984,800' },
+      { sn: 4, type: 'Diamond Villa (6 Bedroom Villa)', plot: '1,000 SQM', outright: '₦384,000,000', m3: '₦418,560,000', m6: '₦453,120,000', m12: '₦522,240,000' },
+      { sn: 5, type: 'Onyx Terrace (Per 4 Bedroom Unit)', plot: '1,000 SQM Dev.', outright: '₦184,662,000', m3: '₦201,281,580', m6: '₦217,901,160', m12: '₦251,140,320' },
+      { sn: 6, type: 'Opal Apartments (Per 2 Bedroom Unit)', plot: '1,000 SQM Dev.', outright: '₦89,551,500', m3: '₦97,611,135', m6: '₦105,670,770', m12: '₦121,790,040' }
     ]
   }
 };
 
 export const PHASE1_PLOTS = [
-  { code: 'A', size: '1,000 SQM', description: 'Terrace Building Plots', count: 32 },
-  { code: 'B', size: '1,000 SQM', description: 'Apartment Building Plots', count: 19 },
-  { code: 'C', size: '700 SQM', description: 'Fully Detached Duplex Plots', count: 23 },
-  { code: 'SD', size: '350 SQM', description: 'Semi-Detached Duplex Plots', count: 42 },
-  { code: 'E', size: '500 SQM', description: 'Fully Detached Duplex Plots', count: 30 },
-  { code: 'V', size: '1,000 SQM', description: 'Executive Villa Plots', count: 13 }
+  { code: 'A', size: '1,000 SQM', description: 'Onyx Terrace Plots', count: 32 },
+  { code: 'B', size: '1,000 SQM', description: 'Opal Apartment Plots', count: 19 },
+  { code: 'C', size: '700 SQM', description: 'Sapphire Duplex Plots', count: 23 },
+  { code: 'SD', size: '350 SQM', description: 'Ruby Residence Plots', count: 42 },
+  { code: 'E', size: '500 SQM', description: 'Emerald Residence Plots', count: 30 },
+  { code: 'V', size: '1,000 SQM', description: 'Diamond Villa Plots', count: 13 }
 ];
 
 export const OFFICES = [
@@ -329,7 +329,7 @@ export const OFFICES = [
 export const FAQS = [
   {
     q: 'What residence types are available at Nigerian Army Hillcrest Estate?',
-    a: 'The collection features six architectural designs: The Sappers Arena (six-bedroom villa), The Queen of the Battle (five-bedroom detached duplex), The Troopers Villa (four-bedroom duplex), The Vulcans Field (four-bedroom terrace), The Ubiquitous (three-bedroom semi-detached), and Two-Bedroom Apartments.'
+    a: "The Signature Residences collection includes Diamond Villa (6-Bedroom Villa, 1,000 sqm), Sapphire Duplex (5-Bedroom Duplex, 700 sqm), Emerald Residence (4-Bedroom Duplex, 500 sqm), Ruby Residence (3-Bedroom Semi-Detached Duplex with Boys' Quarters, 350 sqm), Onyx Terrace (4-Bedroom Terrace Homes), and Opal Apartments (2-Bedroom Apartments)."
   },
   {
     q: 'Are both serviced plots and semi-finished homes available?',

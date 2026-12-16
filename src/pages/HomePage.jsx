@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import PageMeta from '../components/PageMeta';
 import { ESTATE_NAME, PARTNERS, RESIDENCES } from '../data/estateData';
 
-const FEATURED_IDS = ['sappers-arena', 'queen-of-the-battle', 'vulcans-field'];
+const FEATURED_IDS = ['diamond-villa', 'sapphire-duplex', 'onyx-terrace'];
 
 export default function HomePage() {
   const featured = RESIDENCES.filter((r) => FEATURED_IDS.includes(r.id));
@@ -42,15 +42,15 @@ export default function HomePage() {
               src="/assets/images/sappers-arena.webp"
               width="1200"
               height="854"
-              alt={`The Sappers Arena six-bedroom detached villa at ${ESTATE_NAME}`}
+              alt={`Diamond Villa six-bedroom fully detached villa at ${ESTATE_NAME}`}
               fetchPriority="high"
             />
             <figcaption className="hero-glass-caption">
               <div>
-                <strong>The Sappers Arena</strong>
-                <span>Six-Bedroom Detached Villa · 3 Floors · 1,000 SQM</span>
+                <strong>Diamond Villa</strong>
+                <span>6-Bedroom Fully Detached Villa · 3 Floors · 1,000 SQM</span>
               </div>
-              <Link className="link-arrow" to="/residences#sappers-arena" style={{ marginTop: 0 }}>
+              <Link className="link-arrow" to="/residences#diamond-villa" style={{ marginTop: 0 }}>
                 Floor plans
               </Link>
             </figcaption>

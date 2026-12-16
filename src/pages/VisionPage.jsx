@@ -44,7 +44,7 @@ export default function VisionPage() {
               loading="lazy"
               decoding="async"
             />
-            <figcaption>The Queen of the Battle · {ESTATE_NAME}</figcaption>
+            <figcaption>Sapphire Duplex · {ESTATE_NAME}</figcaption>
           </figure>
         </div>
       </section>
