@@ -34,7 +34,7 @@
     });
 
     window.addEventListener('resize', function () {
-      if (window.matchMedia('(min-width: 901px)').matches) closeMenu();
+      if (window.matchMedia('(min-width: 961px)').matches) closeMenu();
     });
   }
 
@@ -48,7 +48,7 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
     revealItems.forEach(function (item) { observer.observe(item); });
   } else {
     revealItems.forEach(function (item) { item.classList.add('is-visible'); });
@@ -65,7 +65,7 @@
 
       var fields = new FormData(form);
       var message = [
-        'Hillcrest Estate property enquiry',
+        'Nigerian Army Hillcrest Estate enquiry',
         '',
         'Name: ' + fields.get('name'),
         'Phone: ' + fields.get('phone'),
@@ -75,7 +75,7 @@
 
       link.href = 'https://wa.me/2349092777711?text=' + encodeURIComponent(message);
       status.hidden = false;
-      status.querySelector('[data-status-copy]').textContent = 'Your enquiry is ready. Open WhatsApp below, review the message, then choose Send. This site does not store or send your details.';
+      status.querySelector('[data-status-copy]').textContent = 'Your enquiry is ready. Open WhatsApp below, review the message, then choose Send. This site does not store or transmit your details to a third party server.';
       link.hidden = false;
       link.focus();
     });

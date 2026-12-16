@@ -1,19 +1,24 @@
-# Nigerian Army Hillcrest Estate
+# About Nigerian Army Hillcrest Estate
 
-Responsive static website for the Hillcrest Estate project in Asokoro II, Abuja.
+Nigerian Army Hillcrest Estate is a 100-hectare master-planned residential community located in the Asokoro II highlands of Abuja, Nigeria. Conceived around the pillars of security, integrity, and comfort, the development unites disciplined engineering with serene natural terrain and convenient access to Abuja's central civic, diplomatic, educational, and commercial districts.
 
-## Pages
+## Development Partners
 
-- `index.html` — Estate overview and introduction
-- `about.html` — Vision and setting
-- `residences.html` — Residence formats
-- `services.html` — Community plan
-- `team.html` — Project partners and organization logos
-- `documentation.html` — Project profile
-- `contact.html` — Office details and property enquiry form
+- Nigerian Army (Institutional Partner)
+- Sappers Engineering Nigerian Limited, SENL (Engineering Partner)
+- City Birds Group (Development Partner)
 
-## Run locally
+## Residence Collection
 
-Serve this directory with any static HTTP server and open `index.html`. The site has no build step or runtime dependencies.
+1. **The Sappers Arena** (Six-Bedroom Detached Villa, three floors, office/study, home gym, attached boys' quarters, and four-car parking)
+2. **The Queen of the Battle** (Five-Bedroom Detached Duplex, two floors, primary suite with walk-in closet, laundry and store, and three-car parking)
+3. **The Troopers Villa** (Four-Bedroom Contemporary Duplex, two floors, primary and upper family lounges, ante room, and two-car parking)
+4. **The Vulcans Field** (Four-Bedroom Terrace Homes, two floors, double-height modern facade, upper family room, and two-car parking)
+5. **The Ubiquitous** (Three-Bedroom Semi-Detached Homes, two floors, ground and upper lounges, balcony, and two-car parking)
+6. **Two-Bedroom Apartment** (Efficient single-level residences arranged in six-unit landscaped blocks with dedicated parking)
 
-The enquiry form prepares a WhatsApp message for you to review and send.
+## Project Offices
+
+Abuja Office: Sappers Engineering Nigerian Limited (SENL), Nigerian Army Properties (NAPL) Complex, Plot 1911 Queen Idia Street, Asokoro, Abuja, Nigeria. Telephone: +234 909 2777 711.
+
+Lagos Office: Headquarters, Nigerian Army Engineers, Bonny Cantonment, Victoria Island, PMB 12731, Lagos, Nigeria. Telephone: +234 909 2777 778, +234 909 2777 717.
