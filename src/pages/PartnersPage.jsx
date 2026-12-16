@@ -76,7 +76,7 @@ export default function PartnersPage() {
               For plot allocations, residence specifications, or corporate enquiries, contact the {ESTATE_NAME} team directly.
             </p>
           </div>
-          <div className="quote-panel" style={{ background: 'var(--forest)' }}>
+          <div className="quote-panel">
             <blockquote>Thoughtful planning. Distinctive living.</blockquote>
             <p>{ESTATE_NAME} · Asokoro II</p>
           </div>

@@ -65,7 +65,7 @@ export default function VisionPage() {
         </div>
       </section>
 
-      <section className="section-forest">
+      <section className="section-glass-band">
         <div className="wrap two-col">
           <div>
             <p className="section-kicker">Core values</p>
@@ -74,7 +74,7 @@ export default function VisionPage() {
               A lasting community where children grow safely, neighbours build lifelong trust, and every home stands as an enduring investment in residential quality.
             </p>
             <div className="button-row">
-              <Link className="button button-light" to="/residences">
+              <Link className="button" to="/residences">
                 Explore the residences <span aria-hidden="true">↗</span>
               </Link>
             </div>

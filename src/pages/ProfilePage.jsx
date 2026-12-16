@@ -18,10 +18,10 @@ export default function ProfilePage() {
             Review residence specifications, floor plan capacities, masterplan allocations, and frequently asked questions for Asokoro II.
           </p>
           <div className="button-row">
-            <a className="button button-light" href="/Hillcrest-Project-Profile.pdf" target="_blank" rel="noopener noreferrer">
+            <a className="button" href="/Hillcrest-Project-Profile.pdf" target="_blank" rel="noopener noreferrer">
               View project profile PDF <span aria-hidden="true">↗</span>
             </a>
-            <a className="button button-outline-light" href="/Hillcrest-Project-Profile.pdf" download>
+            <a className="button button-quiet" href="/Hillcrest-Project-Profile.pdf" download>
               Download profile PDF
             </a>
           </div>
@@ -43,7 +43,7 @@ export default function ProfilePage() {
               Explore floor plans &amp; pricing
             </Link>
           </div>
-          <div className="quote-panel" style={{ background: 'var(--forest)' }}>
+          <div className="quote-panel">
             <blockquote>Security. Integrity. Comfort.</blockquote>
             <p>{ESTATE_NAME} · Asokoro II</p>
           </div>

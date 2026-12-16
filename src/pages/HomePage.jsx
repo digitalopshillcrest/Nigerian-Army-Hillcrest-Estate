@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import PageMeta from '../components/PageMeta';
-import PartnerRibbon from '../components/PartnerRibbon';
-import { ESTATE_NAME, RESIDENCES } from '../data/estateData';
+import { ESTATE_NAME, PARTNERS, RESIDENCES } from '../data/estateData';
 
 const FEATURED_IDS = ['sappers-arena', 'queen-of-the-battle', 'vulcans-field'];
 
@@ -12,60 +11,70 @@ export default function HomePage() {
     <div className="route-view">
       <PageMeta
         title={`${ESTATE_NAME} | Asokoro II, Abuja`}
-        description="Discover Nigerian Army Hillcrest Estate in Asokoro II, Abuja: 100 hectares of master-planned living, six signature architectural residences, floor plans, and tranquil highland surroundings."
+        description="Discover Nigerian Army Hillcrest Estate in Asokoro II, Abuja: 100 hectares of master-planned living, six signature architectural residences, floor plans, and allocation schedules."
       />
 
       <section className="hero">
-        <div className="hero-copy">
-          <p className="section-kicker">{ESTATE_NAME} · Asokoro II</p>
-          <h1>
-            A landmark address to come home <em>to.</em>
-          </h1>
-          <p className="lede">
-            Set across 100 hectares in the highlands of Asokoro II, Abuja, {ESTATE_NAME} pairs disciplined planning with modern residential architecture, landscaped green corridors, and serene family living.
-          </p>
-          <div className="button-row">
-            <Link className="button button-light" to="/residences">
-              Explore the residences <span aria-hidden="true">↗</span>
-            </Link>
-            <Link className="button button-outline-light" to="/contact">
-              Speak with our team
-            </Link>
+        <div className="wrap hero-grid">
+          <div>
+            <span className="hero-badge">{ESTATE_NAME} · Asokoro II, Abuja</span>
+            <h1>A landmark address to come home to.</h1>
+            <p className="lede">
+              Spanning 100 hectares in the highlands of Asokoro II, Abuja, {ESTATE_NAME} pairs disciplined civil planning with modern residential architecture, landscaped green corridors, and serene family living.
+            </p>
+            <div className="button-row">
+              <Link className="button" to="/residences">
+                Explore residences &amp; floor plans <span aria-hidden="true">↗</span>
+              </Link>
+              <Link className="button button-glass" to="/contact">
+                Speak with our team
+              </Link>
+            </div>
+            <ul className="hero-highlights" aria-label="Key estate facts">
+              <li><strong>100 Hectares</strong>Master-planned site</li>
+              <li><strong>6 Residences</strong>Villas to apartments</li>
+              <li><strong>2 Tracks</strong>Service &amp; Public plans</li>
+            </ul>
           </div>
-          <ul className="hero-highlights" aria-label="Key estate facts">
-            <li><strong>100 Hectares</strong> Master-Planned Highland Site</li>
-            <li><strong>06 Typologies</strong> From Villas to Apartments</li>
-            <li><strong>Security · Integrity · Comfort</strong></li>
-          </ul>
-        </div>
 
-        <figure className="hero-media">
-          <img
-            src="/assets/images/sappers-arena.webp"
-            width="1200"
-            height="854"
-            alt={`The Sappers Arena six-bedroom detached villa at ${ESTATE_NAME}`}
-            fetchPriority="high"
-          />
-          <figcaption className="image-label">The Sappers Arena · Six-Bedroom Villa</figcaption>
-        </figure>
+          <figure className="hero-media-card">
+            <img
+              src="/assets/images/sappers-arena.webp"
+              width="1200"
+              height="854"
+              alt={`The Sappers Arena six-bedroom detached villa at ${ESTATE_NAME}`}
+              fetchPriority="high"
+            />
+            <figcaption className="hero-glass-caption">
+              <div>
+                <strong>The Sappers Arena</strong>
+                <span>Six-Bedroom Detached Villa · 3 Floors · 1,000 SQM</span>
+              </div>
+              <Link className="link-arrow" to="/residences#sappers-arena" style={{ marginTop: 0 }}>
+                Floor plans
+              </Link>
+            </figcaption>
+          </figure>
+        </div>
       </section>
 
-      <PartnerRibbon />
+      <section className="section-small">
+        <div className="wrap">
+          <div className="metrics" aria-label="Estate highlights">
+            <div className="metric"><strong>100 ha</strong><span>Master-planned highland site</span></div>
+            <div className="metric"><strong>06 Styles</strong><span>Villas, duplexes, terraces &amp; flats</span></div>
+            <div className="metric"><strong>2 to 6 BR</strong><span>Verified multi-level layouts</span></div>
+            <div className="metric"><strong>Asokoro II</strong><span>Abuja residential district</span></div>
+          </div>
+        </div>
+      </section>
 
-      <div className="wrap metrics" aria-label="Estate highlights">
-        <div className="metric"><strong>100 ha</strong><span>Planned highland community</span></div>
-        <div className="metric"><strong>06</strong><span>Signature residence styles</span></div>
-        <div className="metric"><strong>2 to 6 BR</strong><span>Villas, duplexes, terraces &amp; flats</span></div>
-        <div className="metric"><strong>Asokoro II</strong><span>Elevated Abuja address</span></div>
-      </div>
-
-      <section>
+      <section style={{ paddingTop: 0 }}>
         <div className="wrap">
           <p className="section-kicker">Signature residences</p>
-          <h2>Six architectural homes. One distinguished community.</h2>
+          <h2>Six architectural homes. One planned community.</h2>
           <p className="lede">
-            Every residence at {ESTATE_NAME} is purpose-designed around generous spatial planning, natural daylight, floor-by-floor privacy, and long-term structural resilience.
+            Every home at {ESTATE_NAME} is engineered around balanced room proportions, natural daylight, generous storage, and private off-street parking.
           </p>
 
           <div className="cards">
@@ -100,7 +109,7 @@ export default function HomePage() {
 
           <div className="button-row">
             <Link className="button" to="/residences">
-              Explore residences &amp; pricing <span aria-hidden="true">↗</span>
+              Explore all six residences &amp; pricing <span aria-hidden="true">↗</span>
             </Link>
             <Link className="button button-quiet" to="/community">
               View community masterplan
@@ -109,16 +118,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-forest">
+      <section className="section-glass-band">
         <div className="wrap two-col">
           <div>
             <p className="section-kicker">The neighbourhood</p>
-            <h2>Room to live.<br />Space to belong.</h2>
+            <h2>Room to live. Space to belong.</h2>
             <p className="lede">
-              Planned internal road networks, landscaped green corridors, dependable utilities, and dedicated communal spaces create a sanctuary where neighbours connect and families flourish in peace of mind.
+              Planned internal street networks, landscaped parks, dependable utilities, schools, and shared community spaces create an orderly sanctuary where families thrive.
             </p>
             <div className="button-row">
-              <Link className="button button-light" to="/community">
+              <Link className="button" to="/community">
                 Discover the community plan <span aria-hidden="true">↗</span>
               </Link>
             </div>
@@ -130,32 +139,30 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-paper section-small">
-        <div className="wrap two-col">
-          <div>
-            <p className="section-kicker">Location &amp; setting</p>
-            <h2>Elevated above the everyday.</h2>
-            <p className="lede">
-              Positioned in the Asokoro II highlands, {ESTATE_NAME} enjoys rapid access to Abuja’s Central Business District alongside the calm privacy of elevated terrain.
-            </p>
-            <p>
-              Close to diplomatic districts, international schools, healthcare centres, and commercial hubs, residents balance urban connectivity with quiet highland serenity.
-            </p>
-          </div>
-          <div>
-            <p className="section-kicker">Built on partnership</p>
-            <h3>Three organizations. One enduring standard.</h3>
-            <p className="lede">
-              Delivered through collaboration between the Nigerian Army, Sappers Engineering Nigerian Limited (SENL), and City Birds Group.
-            </p>
-            <div className="button-row">
-              <Link className="button" to="/partners">
-                Meet our partners <span aria-hidden="true">↗</span>
-              </Link>
-              <Link className="button button-quiet" to="/vision">
-                Read our vision
-              </Link>
-            </div>
+      <section>
+        <div className="wrap">
+          <p className="section-kicker">Project consortium</p>
+          <h2>Built through institutional and private partnership.</h2>
+          <p className="lede">
+            Delivered through collaboration between the Nigerian Army, Sappers Engineering Nigerian Limited (SENL), and City Birds Group.
+          </p>
+          <div className="logo-grid">
+            {PARTNERS.map((p) => (
+              <figure className="logo-card" key={p.id}>
+                <img
+                  src={p.logo}
+                  width={p.width}
+                  height={p.height}
+                  alt={p.name}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>
+                  {p.name}
+                  <span>{p.role}</span>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </section>

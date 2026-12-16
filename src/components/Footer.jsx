@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ESTATE_NAME, ESTATE_SUBTITLE, PARTNERS } from '../data/estateData';
+import { ESTATE_NAME, PARTNERS } from '../data/estateData';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -9,18 +9,8 @@ export default function Footer() {
       <div className="wrap">
         <div className="footer-grid">
           <div>
-            <Link className="brand" to="/" aria-label={`${ESTATE_NAME} home`}>
-              <img
-                className="brand-crest"
-                src="/assets/images/nigerian-army-logo.webp"
-                width="38"
-                height="38"
-                alt="Nigerian Army emblem"
-              />
-              <span className="brand-copy">
-                <strong>{ESTATE_NAME}</strong>
-                <small>{ESTATE_SUBTITLE}</small>
-              </span>
+            <Link className="brand-group" to="/" aria-label={`${ESTATE_NAME} home`}>
+              <strong className="brand-title">{ESTATE_NAME}</strong>
             </Link>
             <p className="footer-summary">
               A 100-hectare master-planned residential community in the Asokoro II highlands of Abuja.
@@ -60,7 +50,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <span>{ESTATE_NAME} · {ESTATE_SUBTITLE}</span>
+          <span>{ESTATE_NAME} · Asokoro II, Abuja</span>
           <span>© {year} {ESTATE_NAME}</span>
         </div>
       </div>

@@ -25,7 +25,7 @@ export default function CommunityPage() {
         </div>
       </section>
 
-      <section className="section-forest">
+      <section className="section-glass-band">
         <div className="wrap">
           <p className="section-kicker">The neighbourhood framework</p>
           <h2>Part of a wider master plan.</h2>
