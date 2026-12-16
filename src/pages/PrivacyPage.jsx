@@ -26,7 +26,7 @@ export default function PrivacyPage() {
             This website is designed without advertising trackers, third-party analytics profiles, or silent backend lead databases.
           </p>
           <p>
-            When you complete the enquiry form on the Contact page, your browser validates your details locally and generates an official letterhead enquiry brief. From that page you may download a Microsoft Word (.doc) file or launch a pre-filled WhatsApp message to review and send manually. No information is uploaded or stored on any intermediate web server.
+            When you complete the enquiry form on the Contact page, your browser validates your details locally, automatically generates an official letterhead PDF brief in the browser, and prepares a formatted WhatsApp message for you to review and send. No information is uploaded or stored on any intermediate web server.
           </p>
 
           <h2 style={{ marginTop: '2.5rem' }}>Sensitive information</h2>

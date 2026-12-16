@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import PageMeta from '../components/PageMeta';
-import { ESTATE_NAME, OFFICES } from '../data/estateData';
+import { ESTATE_NAME, ESTATE_SITE_LOCATION, OFFICES } from '../data/estateData';
+import { buildWhatsappText, downloadEnquiryPdfSync, preloadLetterheadLogos } from '../utils/pdfExport';
 
 const TOPICS = [
   'Diamond Villa (6-Bedroom Fully Detached Villa · 1,000 SQM)',
@@ -31,7 +32,12 @@ export default function ContactPage() {
   const [plan, setPlan] = useState(initialPlan);
   const [interest, setInterest] = useState(initialTopic);
   const [message, setMessage] = useState(searchParams.get('message') || '');
+  const [logos, setLogos] = useState(null);
   const formRef = useRef(null);
+
+  useEffect(() => {
+    preloadLetterheadLogos().then(setLogos);
+  }, []);
 
   useEffect(() => {
     if (initialTopic) setInterest(initialTopic);
@@ -62,6 +68,13 @@ export default function ContactPage() {
       date
     };
 
+    // Silently generate and download official three-logo PDF behind the scenes
+    downloadEnquiryPdfSync(entry, logos);
+
+    // Open WhatsApp with pre-filled enquiry summary in the same user click gesture
+    const waHref = `https://wa.me/2349092777711?text=${encodeURIComponent(buildWhatsappText(entry))}`;
+    window.open(waHref, '_blank', 'noopener,noreferrer');
+
     const query = new URLSearchParams(entry).toString();
     navigate(`/enquiry-document?${query}`, { state: entry });
   }
@@ -70,7 +83,7 @@ export default function ContactPage() {
     <div className="route-view">
       <PageMeta
         title={`Contact Us | ${ESTATE_NAME}`}
-        description="Contact the Nigerian Army Hillcrest Estate team in Abuja and Lagos for residence specifications, pricing schedules, and official enquiry documentation."
+        description="Contact the Nigerian Army Hillcrest Estate team in Abuja and Lagos for residence specifications, pricing schedules, driving directions, and property enquiries."
       />
 
       <section className="page-intro">
@@ -86,8 +99,22 @@ export default function ContactPage() {
       <section>
         <div className="wrap contact-layout">
           <div>
-            <p className="section-kicker">Project offices</p>
+            <p className="section-kicker">Locations &amp; Directions</p>
             <h2>Visit or call our team.</h2>
+
+            <div className="contact-card">
+              <h3>{ESTATE_SITE_LOCATION.name}</h3>
+              <address>
+                {ESTATE_SITE_LOCATION.entity}<br />
+                {ESTATE_SITE_LOCATION.address}<br />
+                <span className="caption">Coordinates: {ESTATE_SITE_LOCATION.coordsLabel}</span>
+              </address>
+              <p style={{ marginTop: '.55rem' }}>
+                <a className="link-arrow" href={ESTATE_SITE_LOCATION.directionsUrl} target="_blank" rel="noopener noreferrer">
+                  Get Driving Directions
+                </a>
+              </p>
+            </div>
 
             {OFFICES.map((office) => (
               <div className="contact-card" key={office.city}>
@@ -107,7 +134,7 @@ export default function ContactPage() {
                 </p>
                 <p style={{ marginTop: '.5rem' }}>
                   <a className="link-arrow" href={office.mapsUrl} target="_blank" rel="noopener noreferrer">
-                    Directions in Google Maps
+                    Get Driving Directions
                   </a>
                 </p>
               </div>
@@ -116,9 +143,9 @@ export default function ContactPage() {
 
           <form className="form" id="enquiry-form" ref={formRef} onSubmit={handleSubmit}>
             <p className="section-kicker">Property enquiry</p>
-            <h2>Generate your enquiry brief.</h2>
+            <h2>Send an enquiry.</h2>
             <p className="form-intro">
-              Complete your selections below to open an official letterhead document that you can save as a .doc file or send via WhatsApp.
+              Complete your details below and press Send to save your official PDF brief automatically and continue into WhatsApp.
             </p>
 
             <div className="field">
@@ -213,11 +240,11 @@ export default function ContactPage() {
             </div>
 
             <button className="button" type="submit">
-              Continue to enquiry document <span aria-hidden="true">↗</span>
+              Send <span aria-hidden="true">↗</span>
             </button>
 
             <p className="caption" style={{ margin: '1rem 0 0' }}>
-              Submitting opens your formatted letterhead brief locally in this browser. See our <Link to="/privacy">Privacy Policy</Link>.
+              Your official PDF brief downloads automatically and remains local in this browser. Attach the downloaded PDF in WhatsApp when prompted. See our <Link to="/privacy">Privacy Policy</Link>.
             </p>
           </form>
         </div>

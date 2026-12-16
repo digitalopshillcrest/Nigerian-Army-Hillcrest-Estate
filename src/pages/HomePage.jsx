@@ -1,11 +1,32 @@
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import PageMeta from '../components/PageMeta';
 import { ESTATE_NAME, PARTNERS, RESIDENCES } from '../data/estateData';
 
-const FEATURED_IDS = ['diamond-villa', 'sapphire-duplex', 'onyx-terrace'];
+const FEATURED_IDS = ['sapphire-duplex', 'emerald-residence', 'onyx-terrace'];
 
 export default function HomePage() {
   const featured = RESIDENCES.filter((r) => FEATURED_IDS.includes(r.id));
+  const videoRef = useRef(null);
+  const [videoPlaying, setVideoPlaying] = useState(false);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return undefined;
+
+    const conn = navigator.connection || {};
+    const slow = /(^|-)2g$/.test(conn.effectiveType || '');
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced || conn.saveData || slow) return undefined;
+
+    video.src = '/assets/video/site-video.mp4';
+    video.load();
+    const attempt = video.play();
+    if (attempt && typeof attempt.catch === 'function') {
+      attempt.catch(() => {});
+    }
+    return undefined;
+  }, []);
 
   return (
     <div className="route-view">
@@ -15,10 +36,22 @@ export default function HomePage() {
       />
 
       <section className="hero">
-        <div className="wrap hero-grid">
-          <div>
-            <span className="hero-badge">{ESTATE_NAME} · Asokoro II, Abuja</span>
-            <h1>A landmark address to come home to.</h1>
+        <div className="hero-media">
+          <video
+            ref={videoRef}
+            className={videoPlaying ? 'is-playing' : undefined}
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            aria-hidden="true"
+            tabIndex={-1}
+            onPlaying={() => setVideoPlaying(true)}
+          />
+        </div>
+        <div className="wrap">
+          <div className="hero-inner">
+            <h1>A landmark Address. A lifestyle without compromise.</h1>
             <p className="lede">
               Spanning 100 hectares in the highlands of Asokoro II, Abuja, {ESTATE_NAME} pairs disciplined civil planning with modern residential architecture, landscaped green corridors, and serene family living.
             </p>
@@ -30,46 +63,11 @@ export default function HomePage() {
                 Speak with our team
               </Link>
             </div>
-            <ul className="hero-highlights" aria-label="Key estate facts">
-              <li><strong>100 Hectares</strong>Master-planned site</li>
-              <li><strong>6 Residences</strong>Villas to apartments</li>
-              <li><strong>2 Tracks</strong>Service &amp; Public plans</li>
-            </ul>
-          </div>
-
-          <figure className="hero-media-card">
-            <img
-              src="/assets/images/sappers-arena.webp"
-              width="1200"
-              height="854"
-              alt={`Diamond Villa six-bedroom fully detached villa at ${ESTATE_NAME}`}
-              fetchPriority="high"
-            />
-            <figcaption className="hero-glass-caption">
-              <div>
-                <strong>Diamond Villa</strong>
-                <span>6-Bedroom Fully Detached Villa · 3 Floors · 1,000 SQM</span>
-              </div>
-              <Link className="link-arrow" to="/residences#diamond-villa" style={{ marginTop: 0 }}>
-                Floor plans
-              </Link>
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section className="section-small">
-        <div className="wrap">
-          <div className="metrics" aria-label="Estate highlights">
-            <div className="metric"><strong>100 ha</strong><span>Master-planned highland site</span></div>
-            <div className="metric"><strong>06 Styles</strong><span>Villas, duplexes, terraces &amp; flats</span></div>
-            <div className="metric"><strong>2 to 6 BR</strong><span>Verified multi-level layouts</span></div>
-            <div className="metric"><strong>Asokoro II</strong><span>Abuja residential district</span></div>
           </div>
         </div>
       </section>
 
-      <section style={{ paddingTop: 0 }}>
+      <section>
         <div className="wrap">
           <p className="section-kicker">Signature residences</p>
           <h2>Six architectural homes. One planned community.</h2>

@@ -1,20 +1,17 @@
-import { useState } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import PageMeta from '../components/PageMeta';
 import { ESTATE_NAME, OFFICES, PARTNERS } from '../data/estateData';
-import { buildWhatsappText, generateEnquiryDocBlob } from '../utils/docExport';
+import { buildWhatsappText } from '../utils/pdfExport';
 
 export default function EnquiryDocumentPage() {
   const { state } = useLocation();
   const [searchParams] = useSearchParams();
-  const [notice, setNotice] = useState('');
-  const [downloading, setDownloading] = useState(false);
 
   const data = {
     name: state?.name || searchParams.get('name') || '',
     phone: state?.phone || searchParams.get('phone') || '',
     track: state?.track || searchParams.get('track') || 'General Public',
-    plan: state?.plan || searchParams.get('plan') || 'Outright',
+    plan: state?.plan || searchParams.get('plan') || 'Outright Purchase',
     interest: state?.interest || searchParams.get('interest') || 'Diamond Villa (6-Bedroom Fully Detached Villa · 1,000 SQM)',
     message: state?.message || searchParams.get('message') || '',
     ref: state?.ref || searchParams.get('ref') || 'NAHE-DRAFT',
@@ -28,113 +25,43 @@ export default function EnquiryDocumentPage() {
   const hasApplicant = Boolean(data.name && data.phone);
   const waHref = `https://wa.me/2349092777711?text=${encodeURIComponent(buildWhatsappText(data))}`;
 
-  async function triggerDocDownload() {
-    setDownloading(true);
-    try {
-      const blob = await generateEnquiryDocBlob(data);
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `${data.ref}-Nigerian-Army-Hillcrest-Enquiry.doc`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 4000);
-      return true;
-    } finally {
-      setDownloading(false);
-    }
-  }
-
-  async function handleDownloadOnly() {
-    await triggerDocDownload();
-    setNotice(`Downloaded ${data.ref}-Nigerian-Army-Hillcrest-Enquiry.doc with the official three-partner letterhead.`);
-  }
-
-  async function handleDocAndWhatsapp() {
-    await triggerDocDownload();
-    setNotice('Your formatted .doc letterhead file has been downloaded. Attach it directly inside the WhatsApp conversation that opens.');
-    window.open(waHref, '_blank', 'noopener,noreferrer');
-  }
-
-  const editParams = new URLSearchParams({
-    name: data.name,
-    phone: data.phone,
-    track: data.track,
-    plan: data.plan,
-    topic: data.interest,
-    message: data.message
-  }).toString();
-
   return (
     <div className="route-view">
       <PageMeta
         title={`Official Enquiry Document | ${ESTATE_NAME}`}
-        description="Official letterhead property enquiry document for Nigerian Army Hillcrest Estate with Microsoft Word (.doc) export and WhatsApp submission."
+        description="Official letterhead property enquiry document for Nigerian Army Hillcrest Estate."
       />
 
       <section className="section-paper section-small">
         <div className="wrap">
-          {!hasApplicant && (
+          {!hasApplicant ? (
             <div className="form-status no-print" style={{ marginBottom: '1.5rem' }}>
               <p>
                 No applicant details were provided yet. Complete your enquiry on the{' '}
-                <Link to="/contact">Contact page</Link> to populate your personalized letterhead document.
+                <Link to="/contact">Contact page</Link> to prepare your letterhead document.
               </p>
             </div>
-          )}
-
-          <div className="doc-toolbar no-print">
-            <div>
-              <p className="section-kicker" style={{ marginBottom: '.25rem', display: 'block' }}>Official Enquiry Brief</p>
-              <strong style={{ color: 'var(--ink)' }}>
-                {hasApplicant ? `${data.name} (${data.ref})` : 'Letterhead Preview'}
-              </strong>
-            </div>
-            <div className="doc-actions">
-              <button
-                type="button"
-                className="button"
-                id="doc-whatsapp-btn"
-                disabled={downloading}
-                onClick={handleDocAndWhatsapp}
-              >
-                {downloading ? 'Preparing .doc...' : 'Download .doc & Open WhatsApp ↗'}
-              </button>
-              <button
-                type="button"
-                className="button button-quiet"
-                id="doc-download-btn"
-                disabled={downloading}
-                onClick={handleDownloadOnly}
-              >
-                Download .doc file
-              </button>
-              <a
-                className="button button-quiet"
-                id="whatsapp-direct-link"
-                href={waHref}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                WhatsApp text only ↗
-              </a>
-              <button
-                type="button"
-                className="button button-quiet"
-                onClick={() => window.print()}
-              >
-                Print / Save PDF
-              </button>
-              <Link className="button button-quiet" to={`/contact?${editParams}`}>
-                Edit enquiry
-              </Link>
-            </div>
-          </div>
-
-          {notice && (
-            <div className="form-status no-print" role="status" aria-live="polite" style={{ marginBottom: '1.5rem' }}>
-              {notice}
+          ) : (
+            <div className="doc-toolbar no-print">
+              <div>
+                <p className="section-kicker" style={{ marginBottom: '.25rem', display: 'block' }}>
+                  PDF Saved ({data.ref})
+                </p>
+                <strong style={{ color: 'var(--ink)' }}>
+                  Your letterhead PDF downloaded automatically. Attach the PDF in WhatsApp if your chat window opened.
+                </strong>
+              </div>
+              <div className="doc-actions">
+                <a
+                  className="button"
+                  id="whatsapp-direct-link"
+                  href={waHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open WhatsApp <span aria-hidden="true">↗</span>
+                </a>
+              </div>
             </div>
           )}
 

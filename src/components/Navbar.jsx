@@ -72,7 +72,6 @@ export default function Navbar() {
         </Link>
 
         <div className="header-actions">
-          <a className="header-phone" href="tel:+2349092777711">+234 909 2777 711</a>
           <Link className="nav-cta" to="/contact">
             Make an enquiry <span aria-hidden="true">↗</span>
           </Link>

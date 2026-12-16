@@ -307,6 +307,14 @@ export const PHASE1_PLOTS = [
   { code: 'V', size: '1,000 SQM', description: 'Diamond Villa Plots', count: 13 }
 ];
 
+export const ESTATE_SITE_LOCATION = {
+  name: 'Estate Site Location',
+  entity: 'Nigerian Army Hillcrest Estate',
+  address: 'Asokoro II Highlands Corridor, bordering Navy Admiralty Highlands Estate, Abuja, FCT',
+  coordsLabel: '9.1125° N, 7.5835° E',
+  directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=9.1125,7.5835&travelmode=driving'
+};
+
 export const OFFICES = [
   {
     city: 'Abuja Office',
@@ -314,7 +322,7 @@ export const OFFICES = [
     address: 'Nigerian Army Properties (NAPL) Complex, Plot 1911 Queen Idia Street, Asokoro, Abuja, Nigeria',
     landmark: 'Behind A.A. Rano Filling Station.',
     phones: ['+234 909 2777 711'],
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Plot+1911+Queen+Idia+Street+Asokoro+Abuja+Nigeria'
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Plot+1911+Queen+Idia+Street,+Asokoro,+Abuja,+Nigeria&travelmode=driving'
   },
   {
     city: 'Lagos Office',
@@ -322,7 +330,7 @@ export const OFFICES = [
     address: 'Bonny Cantonment, Victoria Island, PMB 12731, Lagos, Nigeria',
     landmark: 'Victoria Island, Lagos.',
     phones: ['+234 909 2777 778', '+234 909 2777 717'],
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bonny+Cantonment+Victoria+Island+Lagos+Nigeria'
+    mapsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Bonny+Camp,+Victoria+Island,+Lagos,+Nigeria&travelmode=driving'
   }
 ];
 
