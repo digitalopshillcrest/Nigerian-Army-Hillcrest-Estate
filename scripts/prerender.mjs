@@ -13,6 +13,8 @@ const serverEntry = fs.existsSync(path.join(ssrDir, 'entry-server.js'))
 
 const { render } = await import(pathToFileURL(serverEntry).href);
 
+const SITE_URL = 'https://nigerianarmyhillcrestestate.vercel.app';
+
 const ROUTES = [
   {
     path: '/',
@@ -76,6 +78,14 @@ for (const r of ROUTES) {
   html = html.replace(
     /<meta property="og:title" content=".*?">/,
     `<meta property="og:title" content="${escapeAttr(r.title)}">`
+  );
+  html = html.replace(
+    /<meta property="og:description" content=".*?">/,
+    `<meta property="og:description" content="${escapeAttr(r.desc)}">`
+  );
+  html = html.replace(
+    /<meta property="og:url" content=".*?">/,
+    `<meta property="og:url" content="${SITE_URL}${r.path}">`
   );
 
   if (r.path === '/') {
