@@ -19,6 +19,9 @@ const TOPICS = [
 const TRACKS = ['Service Personnel', 'General Public', 'Corporate / Institutional'];
 const PLANS = ['Outright Purchase', '3 Months Instalment', '6 Months Instalment', '12 Months Instalment', 'To be discussed'];
 
+// 8 to 15 digits, with an optional leading + and spaces, hyphens or brackets between them
+const PHONE_PATTERN = String.raw`\s*\+?\(?[0-9](?:[\s\-\(\)]*[0-9]){7,14}\s*`;
+
 export default function ContactPage() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
@@ -26,16 +29,19 @@ export default function ContactPage() {
   const initialTrack = searchParams.get('track') || 'General Public';
   const initialPlan = searchParams.get('plan') || 'Outright Purchase';
 
-  const [name, setName] = useState(searchParams.get('name') || '');
-  const [phone, setPhone] = useState(searchParams.get('phone') || '');
+  const [name, setName] = useState('');
+  const [phone, setPhone] = useState('');
   const [track, setTrack] = useState(initialTrack);
   const [plan, setPlan] = useState(initialPlan);
   const [interest, setInterest] = useState(initialTopic);
-  const [message, setMessage] = useState(searchParams.get('message') || '');
+  const [message, setMessage] = useState('');
   const [logos, setLogos] = useState(null);
+  const [ready, setReady] = useState(false);
   const formRef = useRef(null);
 
   useEffect(() => {
+    // Until React takes over, a native submit would put the applicant's details in the URL
+    setReady(true);
     preloadLetterheadLogos().then(setLogos);
   }, []);
 
@@ -75,8 +81,8 @@ export default function ContactPage() {
     const waHref = `https://wa.me/2349092777711?text=${encodeURIComponent(buildWhatsappText(entry))}`;
     window.open(waHref, '_blank', 'noopener,noreferrer');
 
-    const query = new URLSearchParams(entry).toString();
-    navigate(`/enquiry-document?${query}`, { state: entry });
+    // Pass details in history state only, so they never appear in the URL
+    navigate('/enquiry-document', { state: entry });
   }
 
   return (
@@ -171,14 +177,15 @@ export default function ContactPage() {
                 type="tel"
                 autoComplete="tel"
                 inputMode="tel"
-                pattern="[0-9]{8,15}"
+                pattern={PHONE_PATTERN}
+                title="Enter 8 to 15 digits, for example 0801 234 5678 or +234 801 234 5678."
                 aria-describedby="phone-hint"
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 required
               />
               <span className="hint" id="phone-hint">
-                Enter 8 to 15 digits, including your country code if needed.
+                For example 0801 234 5678 or +234 801 234 5678.
               </span>
             </div>
 
@@ -239,7 +246,7 @@ export default function ContactPage() {
               />
             </div>
 
-            <button className="button" type="submit">
+            <button className="button" type="submit" disabled={!ready}>
               Send <span aria-hidden="true">↗</span>
             </button>
 

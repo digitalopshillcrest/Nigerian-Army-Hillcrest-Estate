@@ -1,21 +1,20 @@
-import { Link, useLocation, useSearchParams } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import PageMeta from '../components/PageMeta';
 import { ESTATE_NAME, OFFICES, PARTNERS } from '../data/estateData';
 import { buildWhatsappText } from '../utils/pdfExport';
 
 export default function EnquiryDocumentPage() {
   const { state } = useLocation();
-  const [searchParams] = useSearchParams();
 
   const data = {
-    name: state?.name || searchParams.get('name') || '',
-    phone: state?.phone || searchParams.get('phone') || '',
-    track: state?.track || searchParams.get('track') || 'General Public',
-    plan: state?.plan || searchParams.get('plan') || 'Outright Purchase',
-    interest: state?.interest || searchParams.get('interest') || 'Diamond Villa (6-Bedroom Fully Detached Villa · 1,000 SQM)',
-    message: state?.message || searchParams.get('message') || '',
-    ref: state?.ref || searchParams.get('ref') || 'NAHE-DRAFT',
-    date: state?.date || searchParams.get('date') || new Date().toLocaleDateString('en-GB', {
+    name: state?.name || '',
+    phone: state?.phone || '',
+    track: state?.track || 'General Public',
+    plan: state?.plan || 'Outright Purchase',
+    interest: state?.interest || 'Diamond Villa (6-Bedroom Fully Detached Villa · 1,000 SQM)',
+    message: state?.message || '',
+    ref: state?.ref || 'NAHE-DRAFT',
+    date: state?.date || new Date().toLocaleDateString('en-GB', {
       day: '2-digit',
       month: 'long',
       year: 'numeric'
