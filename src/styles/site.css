@@ -345,7 +345,6 @@ p { margin: 0 0 1rem; }
 .hero .wrap {
   position: relative;
   z-index: 1;
-  width: 100%;
 }
 .hero-inner {
   max-width: 640px;
