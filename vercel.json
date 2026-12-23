@@ -1,5 +1,11 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/about", "destination": "/vision", "permanent": true },
+    { "source": "/services", "destination": "/community", "permanent": true },
+    { "source": "/team", "destination": "/partners", "permanent": true },
+    { "source": "/documentation", "destination": "/estate-profile", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
