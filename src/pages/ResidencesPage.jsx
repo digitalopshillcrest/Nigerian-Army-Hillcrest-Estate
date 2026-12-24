@@ -33,7 +33,7 @@ export default function ResidencesPage() {
           <p className="section-kicker">{ESTATE_NAME} · Architectural Collection</p>
           <h1>Six homes.<br />One community.</h1>
           <p>
-            Inspect exterior elevations alongside Ground, First, and Second floor layouts, room-by-room spatial dimensions, and flexible plot or semi-finished pricing tracks.
+            See each home from outside, its floor plans, its room sizes, and prices for a plot or a semi-finished home.
           </p>
         </div>
       </section>
@@ -41,9 +41,9 @@ export default function ResidencesPage() {
       <section>
         <div className="wrap">
           <p className="section-kicker">Interactive residences &amp; floor plans</p>
-          <h2>Explore every typology.</h2>
+          <h2>Compare the homes.</h2>
           <p className="lede">
-            Filter by residence format or switch between exterior elevation and floor-plan views inside each home dossier.
+            Choose a type, then switch between the outside view and the floor plans.
           </p>
 
           <div className="filter-bar" role="group" aria-label="Filter residences by category">

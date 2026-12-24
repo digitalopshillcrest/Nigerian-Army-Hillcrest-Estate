@@ -7,15 +7,15 @@ export default function VisionPage() {
     <div className="route-view">
       <PageMeta
         title={`Vision & Setting | ${ESTATE_NAME}`}
-        description="Discover the vision and highland setting of Nigerian Army Hillcrest Estate in Asokoro II, Abuja."
+        description="The plan and location of Nigerian Army Hillcrest Estate in Asokoro II, Abuja."
       />
 
       <section className="page-intro">
         <div className="wrap">
           <p className="section-kicker">{ESTATE_NAME} · Asokoro II</p>
-          <h1>A place shaped by discipline and calm.</h1>
+          <h1>The plan and the place.</h1>
           <p>
-            Discover a 100-hectare master-planned residential community set on elevated terrain in Asokoro II, Abuja.
+            A 100-hectare planned estate on high ground in Asokoro II, Abuja.
           </p>
         </div>
       </section>
@@ -24,12 +24,12 @@ export default function VisionPage() {
         <div className="wrap two-col">
           <div>
             <p className="section-kicker">The vision</p>
-            <h2>A distinguished residential address.</h2>
+            <h2>One estate, planned as a whole.</h2>
             <p className="lede">
-              {ESTATE_NAME} is conceived as a serene, secure sanctuary where security, integrity, and architectural elegance work together in daily life.
+              {ESTATE_NAME} is planned as a quiet, secure place to live.
             </p>
             <p>
-              Across 100 hectares of elevated topography, the development integrates six signature home typologies, manicured green areas, resilient civil utilities, and welcoming neighbourhood amenities.
+              The 100 hectares hold six types of home, green areas, utilities and shared amenities.
             </p>
             <Link className="link-arrow" to="/community">
               Explore the community masterplan
@@ -54,7 +54,7 @@ export default function VisionPage() {
           <p className="section-kicker">Location</p>
           <h2>Asokoro II, Abuja.</h2>
           <p className="lede">
-            Positioned in the Asokoro II highlands, {ESTATE_NAME} offers panoramic surroundings with direct connectivity to Abuja’s civic institutions, diplomatic corridor, international schools, healthcare facilities, and business districts.
+            {ESTATE_NAME} is on the Asokoro II highlands, near Abuja’s government offices, embassies, international schools, hospitals and business districts.
           </p>
           <div className="metrics" style={{ marginTop: '2.5rem', border: '1px solid var(--line)' }}>
             <div className="metric"><strong>Asokoro II</strong><span>Highlands corridor, Abuja</span></div>
@@ -71,7 +71,7 @@ export default function VisionPage() {
             <p className="section-kicker">Core values</p>
             <h2>Security. Integrity. Comfort.</h2>
             <p className="lede">
-              A lasting community where children grow safely, neighbours build lifelong trust, and every home stands as an enduring investment in residential quality.
+              These are the three things the estate is planned around.
             </p>
             <div className="button-row">
               <Link className="button" to="/residences">
@@ -80,7 +80,7 @@ export default function VisionPage() {
             </div>
           </div>
           <div className="quote-panel">
-            <blockquote>Elevated by nature. Defined by excellence.</blockquote>
+            <blockquote>On the Asokoro II highlands, Abuja.</blockquote>
             <p>{ESTATE_NAME}</p>
           </div>
         </div>
@@ -90,7 +90,7 @@ export default function VisionPage() {
         <div className="wrap split">
           <div>
             <p className="section-kicker">Arrange a briefing</p>
-            <h2>Discover {ESTATE_NAME} in person.</h2>
+            <h2>See {ESTATE_NAME} in person.</h2>
             <p>Contact our office in Asokoro, Abuja to review site plans and current residence availability.</p>
           </div>
           <div className="button-row">

@@ -13,9 +13,9 @@ export default function ProfilePage() {
       <section className="page-intro">
         <div className="wrap">
           <p className="section-kicker">Development profile</p>
-          <h1>Discover {ESTATE_NAME}.</h1>
+          <h1>About {ESTATE_NAME}.</h1>
           <p>
-            Review residence specifications, floor plan capacities, masterplan allocations, and frequently asked questions for Asokoro II.
+            The homes, the plot plan and answers to common questions.
           </p>
           <div className="button-row">
             <a className="button" href="/Hillcrest-Project-Profile.pdf" target="_blank" rel="noopener noreferrer">
@@ -32,12 +32,12 @@ export default function ProfilePage() {
         <div className="wrap two-col">
           <div>
             <p className="section-kicker">The development</p>
-            <h2>A residential landmark in Asokoro II.</h2>
+            <h2>The estate at a glance.</h2>
             <p className="lede">
-              {ESTATE_NAME} brings together six signature house typologies, planned internal infrastructure, and green landscapes across 100 hectares in Abuja.
+              Six types of home, with roads, utilities and green space, on 100 hectares in Abuja.
             </p>
             <p>
-              Compare residence configurations below or inspect the full interactive floor plans and pricing schedules on the Residences page.
+              Compare the homes below. Floor plans and prices are on the Residences page.
             </p>
             <Link className="link-arrow" to="/residences">
               Explore floor plans &amp; pricing
@@ -51,7 +51,7 @@ export default function ProfilePage() {
 
         <div className="wrap" style={{ marginTop: '3.5rem' }}>
           <p className="section-kicker">Architectural schedule</p>
-          <h3>Summary of residence typologies.</h3>
+          <h3>The six homes compared.</h3>
           <div className="table-scroll">
             <table className="spec-table">
               <thead>

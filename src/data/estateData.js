@@ -11,7 +11,7 @@ export const PARTNERS = [
     width: 320,
     height: 320,
     summary:
-      'Institutional project sponsor anchoring the standards of security, integrity, and lasting community value at Nigerian Army Hillcrest Estate.'
+      'Project sponsor of Nigerian Army Hillcrest Estate.'
   },
   {
     id: 'senl',
@@ -23,7 +23,7 @@ export const PARTNERS = [
     width: 342,
     height: 288,
     summary:
-      'Engineering partner delivering civil infrastructure oversight, site development coordination, and Abuja and Lagos project operations.'
+      'Engineering partner. Oversees roads, drainage and site works, with offices in Abuja and Lagos.'
   },
   {
     id: 'city-birds',
@@ -34,7 +34,7 @@ export const PARTNERS = [
     width: 960,
     height: 472,
     summary:
-      'Strategic development partner bringing contemporary architectural concepts, master-planned residences, and modern community living to life.'
+      'Development partner. Works on the design of the homes and the estate plan.'
   }
 ];
 
@@ -54,9 +54,9 @@ export const RESIDENCES = [
     kitchen: '1 Large Kitchen (24.9 sqm)',
     extras: "Study (11.1 sqm), Gym (24.5 sqm), Attached Boys' Quarters",
     shortDesc:
-      "Positioned on a 1,000 sqm plot with expansive indoor and outdoor spaces, study, home gym, three lounges, and attached boys' quarters.",
+      "Six bedrooms on a 1,000 sqm plot, with a study, home gym, three lounges and attached boys' quarters.",
     inspiration:
-      'The ultimate expression of luxury, Diamond Villa is majestically positioned on a 1,000 square metre plot. Designed for grand living and gracious entertaining, it features expansive indoor and outdoor spaces, exceptional privacy, and an architectural presence that reflects prestige and uncompromising elegance.',
+      'The largest home on the estate. It stands on a 1,000 square metre plot and has three floors, three lounges, a home gym and a rooftop terrace.',
     image: '/assets/images/sappers-arena.webp',
     alt: 'Diamond Villa six-bedroom fully detached villa exterior',
     views: [
@@ -95,9 +95,9 @@ export const RESIDENCES = [
     kitchen: '1 Large Kitchen (21.9 sqm)',
     extras: '45.5 sqm Primary Suite, Laundry & Store',
     shortDesc:
-      'Occupying a generous 700 sqm plot, designed for spacious family living with seamless functionality and a 45.5 sqm primary suite.',
+      'Five bedrooms on a 700 sqm plot, with a 45.5 sqm main bedroom suite.',
     inspiration:
-      'Occupying a generous 700 square metre plot, Sapphire Duplex is masterfully designed to provide spacious family living with seamless functionality. Every room is carefully proportioned to create an atmosphere of openness, refinement, and effortless sophistication.',
+      'A detached family home on a 700 square metre plot. Two bedrooms are on the ground floor. Upstairs, the family room opens onto a balcony.',
     image: '/assets/images/queen-of-the-battle.webp',
     alt: 'Sapphire Duplex five-bedroom fully detached duplex exterior',
     views: [
@@ -131,9 +131,9 @@ export const RESIDENCES = [
     kitchen: '18.1 sqm Kitchen + 4.6 sqm Store',
     extras: '13.1 sqm Ante Room, 18.4 sqm Dining',
     shortDesc:
-      'Set on 500 sqm, offering contemporary architecture and practical luxury shaped around natural light and ventilation.',
+      'Four bedrooms on a 500 sqm plot, planned for daylight and fresh air.',
     inspiration:
-      'Set on 500 square metres, Emerald Residence offers the perfect harmony of contemporary architecture and practical luxury. Its carefully planned layout maximises natural light, ventilation, and living space, creating a home that is both elegant and welcoming.',
+      'A detached home on a 500 square metre plot, planned for daylight and fresh air. There is a guest suite on the ground floor and three bedrooms upstairs.',
     image: '/assets/images/troopers-villa.webp',
     alt: 'Emerald Residence four-bedroom fully detached duplex exterior',
     views: [
@@ -167,9 +167,9 @@ export const RESIDENCES = [
     kitchen: '1 Large Kitchen (10.0 sqm)',
     extras: '34.1 sqm Primary Suite, 13.1 sqm Balcony',
     shortDesc:
-      "Thoughtfully crafted on a 350 sqm plot complete with Boys' Quarters, blending well-defined living spaces with timeless elegance.",
+      "Three bedrooms on a 350 sqm plot, with Boys' Quarters.",
     inspiration:
-      "Thoughtfully crafted on a 350 square metre plot, Ruby Residence demonstrates that intelligent design can deliver both comfort and distinction. Complete with a Boys' Quarters, it offers well-defined living spaces that combine functionality with timeless elegance.",
+      "A semi-detached home on a 350 square metre plot, with Boys' Quarters. Three bedrooms are upstairs and there is a suite on the ground floor.",
     image: '/assets/images/vulcans-field.webp',
     alt: 'Ruby Residence three-bedroom semi-detached duplex exterior',
     views: [
@@ -203,9 +203,9 @@ export const RESIDENCES = [
     kitchen: '1 Fitted Kitchen',
     extras: 'Covered Porch & Shaded Upper Balcony',
     shortDesc:
-      'Contemporary 4-bedroom terrace development planned to maximise natural light, privacy, and refined community living.',
+      'A terrace of four-bedroom homes, planned for daylight and privacy.',
     inspiration:
-      'The Onyx Terrace development is carefully planned to provide spacious contemporary homes within an exclusive setting. Every residence is designed to maximise space, natural light, privacy, and comfort while fostering a refined sense of community.',
+      'Four homes in a terrace on a 1,000 square metre plot. Each has its own lounge, dining area, kitchen and upper balcony.',
     image: '/assets/images/ubiquitous.webp',
     alt: 'Onyx Terrace four-bedroom terrace homes exterior',
     views: [
@@ -239,9 +239,9 @@ export const RESIDENCES = [
     kitchen: '1 Fitted Kitchen (8.3 sqm)',
     extras: '6 Exclusive Units in Landscaped Block',
     shortDesc:
-      'Six exclusive 2-bedroom apartments thoughtfully designed for stylish, efficient, and comfortable living in a secure setting.',
+      'Six two-bedroom apartments on a 1,000 sqm plot.',
     inspiration:
-      'Comprising six exclusive 2-bedroom apartments across a 1,000 square metre development, Opal Apartments are thoughtfully designed to deliver stylish, efficient, and comfortable living within a beautifully landscaped residential setting.',
+      'Six two-bedroom apartments on a 1,000 square metre plot. Each has its own bathrooms, a visitor toilet and a covered porch.',
     image: '/assets/images/two-bedroom-apartment.webp',
     alt: 'Opal Apartments two-bedroom residential block exterior',
     views: [

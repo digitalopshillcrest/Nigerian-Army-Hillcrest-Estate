@@ -32,7 +32,7 @@ export default function HomePage() {
     <div className="route-view">
       <PageMeta
         title={`${ESTATE_NAME} | Asokoro II, Abuja`}
-        description="Discover Nigerian Army Hillcrest Estate in Asokoro II, Abuja: 100 hectares of master-planned living, six signature architectural residences, floor plans, and allocation schedules."
+        description="Nigerian Army Hillcrest Estate in Asokoro II, Abuja: 100 hectares, six types of home, floor plans and prices."
       />
 
       <section className="hero">
@@ -51,9 +51,9 @@ export default function HomePage() {
         </div>
         <div className="wrap">
           <div className="hero-inner">
-            <h1>A landmark Address. A lifestyle without compromise.</h1>
+            <h1>Homes and plots in Asokoro II, Abuja.</h1>
             <p className="lede">
-              Spanning 100 hectares in the highlands of Asokoro II, Abuja, {ESTATE_NAME} pairs disciplined civil planning with modern residential architecture, landscaped green corridors, and serene family living.
+              {ESTATE_NAME} is a 100-hectare planned estate with six types of home, serviced plots, roads, parks and schools in the plan.
             </p>
             <div className="button-row">
               <Link className="button" to="/residences">
@@ -72,7 +72,7 @@ export default function HomePage() {
           <p className="section-kicker">Signature residences</p>
           <h2>Six architectural homes. One planned community.</h2>
           <p className="lede">
-            Every home at {ESTATE_NAME} is engineered around balanced room proportions, natural daylight, generous storage, and private off-street parking.
+            Compare the rooms, floor plans and prices of each one.
           </p>
 
           <div className="cards">
@@ -120,9 +120,9 @@ export default function HomePage() {
         <div className="wrap two-col">
           <div>
             <p className="section-kicker">The neighbourhood</p>
-            <h2>Room to live. Space to belong.</h2>
+            <h2>What is planned around the homes.</h2>
             <p className="lede">
-              Planned internal street networks, landscaped parks, dependable utilities, schools, and shared community spaces create an orderly sanctuary where families thrive.
+              Internal roads, parks, utilities, schools and shared spaces.
             </p>
             <div className="button-row">
               <Link className="button" to="/community">
@@ -140,9 +140,9 @@ export default function HomePage() {
       <section>
         <div className="wrap">
           <p className="section-kicker">Project consortium</p>
-          <h2>Built through institutional and private partnership.</h2>
+          <h2>Who is behind the estate.</h2>
           <p className="lede">
-            Delivered through collaboration between the Nigerian Army, Sappers Engineering Nigerian Limited (SENL), and City Birds Group.
+            A partnership between the Nigerian Army, Sappers Engineering Nigerian Limited (SENL), and City Birds Group.
           </p>
           <div className="logo-grid">
             {PARTNERS.map((p) => (

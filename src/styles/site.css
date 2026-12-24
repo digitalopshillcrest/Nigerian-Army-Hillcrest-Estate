@@ -649,16 +649,12 @@ p { margin: 0 0 1rem; }
 }
 .feature {
   display: grid;
-  grid-template-columns: 2.3rem 1fr;
-  gap: .9rem;
-  align-items: start;
   padding: 1.35rem;
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.8);
   border: 1px solid var(--glass-border);
   box-shadow: var(--shadow-sm);
 }
-.feature-num { color: var(--accent); font-size: .95rem; font-weight: 600; }
 .feature h3 { margin-bottom: .3rem; font-size: 1rem; font-weight: 600; color: var(--ink); }
 .feature p { margin: 0; color: var(--ink-body); font-size: .86rem; }
 

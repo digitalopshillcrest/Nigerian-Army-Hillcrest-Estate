@@ -15,7 +15,7 @@ export default function PartnersPage() {
           <p className="section-kicker">{ESTATE_NAME} · Partnership</p>
           <h1>Built through partnership.</h1>
           <p>
-            {ESTATE_NAME} unites institutional stewardship, civil engineering excellence, and private real estate delivery across Asokoro II, Abuja.
+            Three organisations are delivering {ESTATE_NAME}.
           </p>
         </div>
       </section>
@@ -25,7 +25,7 @@ export default function PartnersPage() {
           <p className="section-kicker">Project organizations</p>
           <h2>Working together at {ESTATE_NAME}.</h2>
           <p className="lede">
-            Three organizations collaborate to plan, engineer, and deliver the 100-hectare Asokoro II residential community.
+            What each one does.
           </p>
 
           <div className="partner-grid">
@@ -68,16 +68,16 @@ export default function PartnersPage() {
         <div className="wrap two-col">
           <div>
             <p className="section-kicker">Project governance</p>
-            <h2>A team with a shared standard.</h2>
+            <h2>Questions about the estate?</h2>
             <p className="lede">
-              Engineering discipline, master planning, and residential design expertise work side by side to shape an enduring neighbourhood in Asokoro II.
+              Planning, engineering and house design are handled together.
             </p>
             <p>
               For plot allocations, residence specifications, or corporate enquiries, contact the {ESTATE_NAME} team directly.
             </p>
           </div>
           <div className="quote-panel">
-            <blockquote>Thoughtful planning. Distinctive living.</blockquote>
+            <blockquote>Security. Integrity. Comfort.</blockquote>
             <p>{ESTATE_NAME} · Asokoro II</p>
           </div>
         </div>

@@ -18,9 +18,9 @@ export default function CommunityPage() {
       <section className="page-intro">
         <div className="wrap">
           <p className="section-kicker">Life at {ESTATE_NAME}</p>
-          <h1>Considered beyond the home.</h1>
+          <h1>More than the homes.</h1>
           <p>
-            Across 100 hectares in Asokoro II, planned phases integrate schools, shopping centres, green parks, dependable civil utilities, and orderly residential clusters.
+            The plan for the 100 hectares includes schools, shopping centres, parks and utilities.
           </p>
         </div>
       </section>
@@ -30,15 +30,15 @@ export default function CommunityPage() {
           <p className="section-kicker">The neighbourhood framework</p>
           <h2>Part of a wider master plan.</h2>
           <p className="lede">
-            Every street, utility corridor, landscaped park, and residential cluster at {ESTATE_NAME} is engineered for orderly everyday living.
+            Roads, utilities, parks and homes are planned together.
           </p>
           <div className="feature-list">
-            <article className="feature"><span className="feature-num">01</span><div><h3>Connected internal roads</h3><p>Well-planned street networks connect every residential cluster smoothly to arterial estate avenues.</p></div></article>
-            <article className="feature"><span className="feature-num">02</span><div><h3>Landscaped green surroundings</h3><p>Elevated highland contours, dedicated parks, and open green spaces bring calm throughout the community.</p></div></article>
-            <article className="feature"><span className="feature-num">03</span><div><h3>Dependable utilities</h3><p>Serviced plots and modern civil infrastructure engineering support reliable power, water, and drainage systems.</p></div></article>
-            <article className="feature"><span className="feature-num">04</span><div><h3>Schools &amp; commercial hubs</h3><p>Master-planned sites allocate dedicated parcels for community schools, shopping centres, and everyday convenience.</p></div></article>
-            <article className="feature"><span className="feature-num">05</span><div><h3>Shared community amenities</h3><p>Neighbourhood recreational zones encourage resident wellness, interaction, and strong social cohesion.</p></div></article>
-            <article className="feature"><span className="feature-num">06</span><div><h3>Controlled perimeter security</h3><p>Disciplined estate access management provides confidence and peace of mind around the clock.</p></div></article>
+            <article className="feature"><div><h3>Connected internal roads</h3><p>Streets link every group of homes to the main estate roads.</p></div></article>
+            <article className="feature"><div><h3>Parks and open space</h3><p>The plan sets land aside for parks and open green space.</p></div></article>
+            <article className="feature"><div><h3>Utilities</h3><p>Serviced plots, with power, water and drainage in the plan.</p></div></article>
+            <article className="feature"><div><h3>Schools and shops</h3><p>Plots are set aside for schools and shopping centres.</p></div></article>
+            <article className="feature"><div><h3>Recreation</h3><p>The plan has shared recreation areas for residents.</p></div></article>
+            <article className="feature"><div><h3>Controlled entry</h3><p>Entry to the estate is managed.</p></div></article>
           </div>
         </div>
       </section>
@@ -48,7 +48,7 @@ export default function CommunityPage() {
           <p className="section-kicker">Masterplan &amp; cadastral layout</p>
           <h2>100-hectare phased development.</h2>
           <p className="lede">
-            Designed at 1:2500 cadastral scale across Phases 1, 2, and 3, featuring residential enclaves alongside dedicated school sites, shopping centres, a 4,625 sqm park and garden, and an open recreation reserve.
+            Designed at 1:2500 cadastral scale across Phases 1, 2, and 3, with homes, school sites, shopping centres, a 4,625 sqm park and garden, and an open recreation reserve.
           </p>
 
           <div className="two-col" style={{ marginTop: '2.2rem', alignItems: 'start' }}>
@@ -77,7 +77,7 @@ export default function CommunityPage() {
             <div>
               <h3 style={{ marginBottom: '.65rem' }}>Phase 1 parcel breakdown</h3>
               <p style={{ color: 'var(--muted)', fontSize: '.92rem' }}>
-                Phase 1 encompasses {totalPlots} primary residential allocations distributed across six plot classifications.
+                Phase 1 has {totalPlots} plots of six kinds.
               </p>
               <div className="table-scroll" style={{ marginTop: '1rem' }}>
                 <table className="spec-table" style={{ minWidth: '0' }}>
@@ -99,7 +99,7 @@ export default function CommunityPage() {
                       </tr>
                     ))}
                     <tr>
-                      <td colSpan={3}><strong>Phase 1 Analyzed Total</strong></td>
+                      <td colSpan={3}><strong>Phase 1 total</strong></td>
                       <td><strong>{totalPlots}</strong></td>
                     </tr>
                   </tbody>
@@ -115,7 +115,7 @@ export default function CommunityPage() {
           <div>
             <p className="section-kicker">Discover the residences</p>
             <h2>Find your place at {ESTATE_NAME}.</h2>
-            <p>Explore our six signature home collections, inspect floor plans, and review allocation schedules.</p>
+            <p>Compare the six homes, their floor plans and their prices.</p>
           </div>
           <div className="button-row">
             <Link className="button button-light" to="/residences">
